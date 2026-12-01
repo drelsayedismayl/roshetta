@@ -182,7 +182,7 @@ h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.2;margin:10px 0 6px;font-wei
 <div id="news" hidden><div class="mbox"><div class="ic">🔔</div><h3>آخر التحديثات</h3><div id="nlist"></div><a class="btn o" id="tgl" target="_blank" rel="noopener">✈️ اشترك على Telegram</a> <button class="btn p" id="nok">تمام</button></div></div>
 <div id="modal" hidden><div class="mbox"><div class="ic">💡</div><h3>نصيحة اليوم</h3><small id="mcat" style="color:var(--mute)"></small><p id="mtxt"></p><button class="btn p" id="mok">فهمتها ✓</button></div></div>
 
-<script>var C=(function(){var x=new XMLHttpRequest();x.open('GET','data/content.json?v='+Date.now(),false);x.send();return JSON.parse(x.responseText)})();
+<script>var C=(function(){try{var x=new XMLHttpRequest();x.open('GET','data/content.json?v='+Date.now(),false);x.send();if(x.status===200){var t=x.responseText,j=JSON.parse(t);try{localStorage.setItem('rs_content',t)}catch(e){}return j}}catch(e){}try{var s=localStorage.getItem('rs_content');if(s)return JSON.parse(s)}catch(e){}throw new Error('no content (offline, first visit)')})();
 
 var LINKS=C.LINKS;
 var TIPS=C.TIPS;
@@ -589,6 +589,6 @@ var host=document.getElementById('bell');if(host)host.insertAdjacentElement('bef
 addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.hidden=false});
 b.onclick=function(){if(dp){dp.prompt();dp=null;b.hidden=true}else{var m=document.createElement('div');m.style.cssText='position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:30;padding:20px';m.innerHTML='<div class="mbox" style="text-align:start;max-width:420px"><h3>📲 ثبّت التطبيق</h3><p style="font-size:1rem;font-weight:400">على iPhone: افتح الموقع في Safari، اضغط زر المشاركة (⬆️) ثم "Add to Home Screen".</p><p style="font-size:1rem;font-weight:400">على Android: من قائمة المتصفح اختار "Install app" أو "Add to Home screen".</p><button class="btn p" id="ibc">تمام</button></div>';document.body.appendChild(m);m.onclick=function(e){if(e.target===m||e.target.id==='ibc')m.remove()}}}})();
 </script>
-<script src="firebase-config.js"></script><script src="account.js"></script><script src="onboard.js"></script><script src="drugs.js"></script>
+<script src="firebase-config.js"></script><script src="account.js"></script><script src="onboard.js"></script><script src="streak.js"></script><script src="drugs.js"></script>
 </body>
 </html>
