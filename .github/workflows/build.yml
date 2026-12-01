@@ -17,13 +17,17 @@ permissions:
   pages: write
   id-token: write
 
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
 jobs:
   site:
     if: github.event_name != 'schedule'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.dep.outputs.page_url }}
+      url: ${{ steps.dep2.outputs.page_url || steps.dep1.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -33,40 +37,15 @@ jobs:
           if [ -d updates ]; then cp -r updates/. _site/; fi
           python3 _tools/tools/merge.py _site/data/content.json updates/extra.json
           rm -f _site/extra.json
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
-      - id: dep
+      - id: dep1
         uses: actions/deploy-pages@v4
-
-  apk:
-    if: github.event_name != 'schedule'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: unzip -q site.zip 'android-app/*' -d .
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
-      - working-directory: android-app
-        run: |
-          npm install
-          npx cap add android
-          npx --yes @capacitor/assets generate --android
-          cd android
-          chmod +x gradlew
-          ./gradlew assembleDebug
-      - run: cp android-app/android/app/build/outputs/apk/debug/app-debug.apk roshetta.apk
-      - uses: softprops/action-gh-release@v2
-        with:
-          tag_name: roshetta-android
-          name: روشتة للأندرويد
-          files: roshetta.apk
-          make_latest: true
+        continue-on-error: true
+      - id: dep2
+        if: steps.dep1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
 
   notify:
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.notify)
