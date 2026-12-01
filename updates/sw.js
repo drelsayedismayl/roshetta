@@ -1,7 +1,7 @@
 /* Service worker: offline support + safe updates.
    لما تغيّر أي ملف ضروري ارفع رقم الإصدار هنا (VERSION) عشان الأجهزة تحدّث نفسها. */
 try{self.window=self;importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js','https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js','firebase-config.js');if(self.FIREBASE_CONFIG&&self.FIREBASE_CONFIG.apiKey){firebase.initializeApp(self.FIREBASE_CONFIG);firebase.messaging()}}catch(e){}
-const VERSION = 'v2026.11.27a';
+const VERSION = 'v2026.12.01a';
 const CACHE = 'pharma-' + VERSION;
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'data/content.json', 'images/dr.jpg', 'icons/icon-192.png'];
 self.addEventListener('install', e => {
