@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>روشتة | د. السيد إسماعيل</title>
+<meta name="description" content="د. السيد إسماعيل: صيدلي وصانع محتوى. نصايح دوائية، مكتبة الأمراض الجلدية، فاحص التداخلات الدوائية، وكويز صيدلة.">
+<meta property="og:title" content="روشتة | د. السيد إسماعيل">
+<meta property="og:description" content="نصايح دوائية، أمراض جلدية، تداخلات دوائية، وكويز صيدلة بالعربي.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0f8f7e">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef5f3;--card:#fff;--ink:#10302b;--mute:#587571;--brand:#0f8f7e;--brand2:#0a6a5d;--soft:#dff1ed;--line:#d3e3df;--accent:#f2a93b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1917;--card:#132522;--ink:#e6f4f1;--mute:#91b2ad;--brand:#2fc2ad;--brand2:#1f9b89;--soft:#19332f;--line:#234540}}
+:root[data-theme="dark"]{--bg:#0b1917;--card:#132522;--ink:#e6f4f1;--mute:#91b2ad;--brand:#2fc2ad;--brand2:#1f9b89;--soft:#19332f;--line:#234540}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.7;display:flex;flex-direction:column;overflow:hidden}
+button{font-family:inherit}a{color:inherit;text-decoration:none}
+header{flex:none;background:var(--card);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:14px;padding:6px 18px}
+.logo{font-weight:800;color:var(--brand);white-space:nowrap}
+.tabs{display:flex;gap:4px;flex:1;justify-content:center;overflow-x:auto}
+.tab{display:flex;flex-direction:column;align-items:center;gap:0;border:0;background:none;color:var(--mute);padding:5px 14px;border-radius:12px;cursor:pointer;font-size:.8rem;white-space:nowrap;transition:.2s}
+.tab span{font-size:1.35rem;line-height:1.3}
+.tab:hover{background:var(--soft);color:var(--brand)}
+.tab.on{background:var(--brand);color:#fff}
+.mode{border:1.5px solid var(--line);background:var(--bg);border-radius:10px;padding:4px 10px;cursor:pointer}
+main{flex:1;min-height:0;position:relative}
+.panel{position:absolute;inset:0;overflow:auto;padding:24px;display:none}
+.panel.on{display:block;animation:in .35s}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+.in{max-width:1100px;margin:auto;min-height:100%;display:flex;flex-direction:column;justify-content:center}
+h2{margin:0 0 4px;font-size:1.7rem;font-weight:800}.sub{margin:0 0 18px;color:var(--mute)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center}
+.badge{display:inline-block;background:var(--soft);color:var(--brand2);padding:3px 14px;border-radius:99px;font-size:.85rem;font-weight:600}
+h1{font-size:clamp(2rem,4.6vw,3.2rem);line-height:1.2;margin:10px 0 6px;font-weight:800}h1 span{color:var(--brand)}
+.en{direction:ltr;color:var(--mute);font-weight:600;letter-spacing:.5px;margin:0 0 10px;text-align:right}
+.lead{color:var(--mute);max-width:520px}
+.stats{display:flex;gap:10px;margin:18px 0;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 18px;text-align:center}
+.stat b{display:block;color:var(--brand);font-size:1.4rem;font-weight:800;line-height:1.3}.stat small{color:var(--mute)}
+.btn{padding:10px 22px;border-radius:12px;font-weight:600;border:2px solid var(--brand);cursor:pointer;font-size:1rem;display:inline-block;transition:.2s}
+.btn.p{background:var(--brand);color:#fff}.btn.p:hover{background:var(--brand2);border-color:var(--brand2)}
+.btn.o{background:transparent;color:var(--brand)}.btn.o:hover{background:var(--soft)}
+.photo{justify-self:center;position:relative}
+.photo img{width:min(340px,60vw);aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:200px 200px 28px 28px;box-shadow:0 24px 50px rgba(15,143,126,.3);border:6px solid var(--card)}
+.photo:before{content:"";position:absolute;inset:18px -18px -18px 18px;border-radius:200px 200px 28px 28px;background:var(--brand);opacity:.18;z-index:-1}
+.photo i{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:4px 12px;font-style:normal;font-weight:600;font-size:.85rem;box-shadow:0 8px 20px rgba(0,0,0,.1)}
+.photo i:nth-of-type(1){top:30px;inset-inline-start:-26px}.photo i:nth-of-type(2){bottom:60px;inset-inline-end:-26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.about h3{margin:0 0 6px;color:var(--brand)}.about p{margin:0 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:5px 15px;cursor:pointer;font-size:.92rem}
+.chip.on,.chip:hover{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:8px;border-top:4px solid var(--brand)}
+.tcard small{color:var(--brand2);font-weight:600}.tcard p{margin:0}
+.quiz{max-width:720px;margin:auto;width:100%}
+.qh{display:flex;justify-content:space-between;color:var(--mute);font-size:.9rem}
+.qbar{height:6px;background:var(--soft);border-radius:9px;margin:8px 0 16px;overflow:hidden}.qbar i{display:block;height:100%;background:var(--brand)}
+.quiz h3{margin:0 0 14px;font-size:1.2rem;line-height:1.6}
+.opt{display:block;width:100%;text-align:start;margin-bottom:9px;padding:11px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:1rem;cursor:pointer;direction:ltr;text-align:left}
+.opt:hover{border-color:var(--brand)}.opt.ok{background:#1b9a5a;color:#fff;border-color:#1b9a5a}.opt.bad{background:#c8453d;color:#fff;border-color:#c8453d}
+.qres{text-align:center}.qres b{font-size:3.4rem;color:var(--brand);display:block}
+.gm{display:grid;grid-template-columns:auto 1fr;gap:26px;align-items:center;border-inline-start:6px solid var(--accent)}
+.gm .ic{font-size:4.5rem}.gm h3{margin:0;font-size:1.5rem}.gm p{color:var(--mute)}
+.soc{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.soc a{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;text-align:center;transition:.2s;display:block}
+.soc a:hover{background:var(--brand);color:#fff;transform:translateY(-4px)}.soc a:hover small{color:#fff}
+.soc span{font-size:2.2rem;display:block}.soc b{display:block}.soc small{color:var(--mute)}
+.note{font-size:.8rem;color:var(--mute);margin-top:12px}
+#modal{position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:20;padding:20px;backdrop-filter:blur(4px)}
+#modal[hidden]{display:none}
+.mbox{background:var(--card);border-radius:24px;max-width:480px;width:100%;padding:28px;text-align:center;animation:pop .35s;border-top:6px solid var(--brand)}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.mbox .ic{font-size:2.6rem}.mbox h3{margin:2px 0 8px;color:var(--brand)}.mbox p{font-size:1.15rem;font-weight:600;margin:0 0 18px}
+.wheelsec{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;margin-top:30px;padding-bottom:20px}
+.whl{position:relative;width:min(300px,78vw)}.wp{position:absolute;top:-16px;left:50%;transform:translateX(-50%);color:var(--accent);font-size:1.8rem;z-index:2;line-height:1}
+.whl svg{width:100%;display:block;transition:transform 4.2s cubic-bezier(.17,.67,.12,1);filter:drop-shadow(0 10px 20px rgba(0,0,0,.25))}
+.wr h3{margin:0 0 8px;color:var(--brand)}.wr p{margin:0 0 10px}.wr .opt{direction:rtl;text-align:start}
+.dnote{color:var(--mute);font-size:.88rem}
+@media(max-width:800px){.wheelsec{grid-template-columns:1fr;justify-items:center}.wr{width:100%}}
+.srch{width:100%;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-family:inherit;font-size:1rem;margin-bottom:12px}.srch:focus{outline:2px solid var(--brand)}
+#cmod{position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:20;padding:20px;backdrop-filter:blur(4px)}#cmod[hidden]{display:none}#cmod .mbox{max-height:88vh;overflow:auto}
+.csec{background:var(--soft);border-radius:12px;padding:10px 14px;margin:0 0 10px}.csec b{color:var(--brand2);display:block}.csec.red{border-inline-start:4px solid #c8453d}
+.cimg{background:var(--soft);border:2px dashed var(--line);border-radius:14px;text-align:center;padding:24px;color:var(--mute);margin-bottom:12px}
+.ccard{cursor:pointer;transition:.2s}.ccard:hover{transform:translateY(-3px);border-color:var(--brand)}.ccard .ci{font-size:1.8rem}.ccard b{display:block}.ccard em{color:var(--mute);font-style:normal;direction:ltr;display:block;text-align:right;font-size:.88rem}
+#news{position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:20;padding:20px;backdrop-filter:blur(4px)}#news[hidden]{display:none}
+#bell{position:relative}#bdg{position:absolute;top:-7px;inset-inline-start:-7px;background:#c8453d;color:#fff;border-radius:99px;font-size:.7rem;padding:0 6px;font-weight:600}#bdg:empty{display:none}
+.nrow{text-align:start;background:var(--soft);border-radius:12px;padding:10px 14px;margin:0 0 8px}.nrow small{color:var(--mute);display:block}.nrow.new{border-inline-start:4px solid var(--accent)}
+#nlist{max-height:46vh;overflow:auto;margin-bottom:14px}
+@media(max-width:800px){header{flex-wrap:wrap}.logo{display:none}.hero,.about,.gm{grid-template-columns:1fr}.photo{order:-1}.photo img{width:200px}.photo i{display:none}.panel{padding:16px}.in{justify-content:flex-start}.tab{padding:4px 10px}}
+</style>
+<style>
+@media(max-width:800px){header{padding:6px 10px}.tabs{order:3;flex-basis:100%;justify-content:flex-start;padding-bottom:2px}header .mode{margin-inline-start:auto}.stats{flex-wrap:nowrap;gap:6px}.stat{flex:1;padding:6px 8px}.stat b{font-size:1.05rem}.ft{font-size:.72rem}}
+.tabs{scrollbar-width:none}.tabs::-webkit-scrollbar{display:none}
+</style>
+<style>#dtmod .wx{color:#fff}.dtb .note{font-size:.8rem;font-weight:400;margin-top:8px}.bk{align-self:flex-start}</style>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/favicon-48.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="apple-touch-icon" sizes="152x152" href="icons/apple-touch-icon-152.png">
+<link rel="apple-touch-icon" sizes="167x167" href="icons/apple-touch-icon-167.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="روشتة">
+</head>
+<body>
+<header><div class="logo">💊 د. السيد إسماعيل</div>
+<nav class="tabs" id="tabs">
+<button class="tab" data-p="home"><span>🏠</span>الرئيسية</button>
+<button class="tab" data-p="about"><span>👨‍⚕️</span>عني</button>
+<button class="tab" data-p="game"><span>🎮</span>الألعاب</button>
+<button class="tab" data-p="tips"><span>💡</span>نصايح</button>
+<button class="tab" data-p="skin"><span>🧴</span>البشرة</button>
+<button class="tab" data-p="quiz"><span>🧠</span>اختبر نفسك</button>
+
+<button class="tab" data-p="follow"><span>🤝</span>تابعني</button>
+</nav><button class="mode" id="bell" aria-label="updates">🔔<b id="bdg"></b></button><button class="mode" id="mode" aria-label="theme">🌓</button></header>
+
+<main>
+<section class="panel" id="p-home"><div class="in"><div class="hero">
+<div><span class="badge">Pharmacist • Content Creator</span>
+<h1>أهلًا، أنا <span>د. السيد إسماعيل</span></h1>
+<p class="en">Dr. Elsayed Ismayl</p>
+<p class="lead">صيدلي بأبسّط المعلومة الدوائية بالمصري، وبقدّم نصايح وأدوات تساعدك تفهم دواك صح.</p>
+<div class="stats">
+<div class="stat"><b data-n="170000">0</b><small>Instagram</small></div>
+<div class="stat"><b data-n="77000">0</b><small>Facebook</small></div>
+<div class="stat"><b data-n="50000">0</b><small>TikTok</small></div></div>
+<button class="btn p" data-go="quiz">🧠 اختبر نفسك</button> <button class="btn o" data-go="tips">💡 نصايح</button></div>
+<div class="photo"><img alt="د. السيد إسماعيل" src="images/dr.jpg"><i>💊 Pharmacist</i><i>📱 300K+ Followers</i></div>
+</div></div></section>
+
+<section class="panel" id="p-about"><div class="in">
+<h2>👨‍⚕️ عني</h2><p class="sub">About</p>
+<div class="about">
+<div class="card"><h3>Pharmacist | Health Content Creator</h3>
+<p>صيدلي شغوف بتبسيط المعلومات الدوائية وتوعية الناس باستخدام الدواء بشكل آمن وصحيح.</p>
+<p>بدرس صيدلة (Pharm D) في كلية الصيدلة، جامعة المنصورة.</p></div>
+<div class="card"><h3>إيه اللي بقدّمه؟</h3>
+<p>💊 محتوى توعوي عن الأدوية والـ Pharmacology بالعربي المبسّط.</p>
+<p>🎮 أدوات تفاعلية زي لعبة "صيدلي تحت الضغط".</p>
+<p>🎥 أكتر من 300 ألف متابع على المنصات المختلفة.</p></div>
+</div></div></section>
+
+<section class="panel" id="p-tips"><div class="in" style="justify-content:flex-start">
+<h2>💡 نصايح صيدلانية</h2><p class="sub">اختار القسم، أو اضغط نصيحة عشوائية.</p>
+<div class="chips" id="chips"></div>
+<div class="tg" id="tg"></div>
+<p class="note">للتوعية العامة ولا تغني عن استشارة الطبيب أو الصيدلي.</p></div></section>
+
+<section class="panel" id="p-skin"><div class="in" style="justify-content:flex-start"><h2>🧴 العناية بالبشرة</h2><p class="sub">Skin Care Academy</p><div class="chips" id="skmode"><button class="chip on" data-m="cases">🩺 مكتبة الحالات</button><button class="chip" data-m="basics">🧴 أساسيات العناية</button></div><div id="cases"><input id="csq" class="srch" placeholder="🔍 ابحث عن حالة (مثلًا: scabies أو حب الشباب)"><div class="chips" id="cscats"></div><div class="tg" id="cstg"></div></div><div id="basics" hidden><div class="chips" id="skchips"></div><div class="tg" id="sktg"></div></div><p class="note">معلومات توعوية. لو عندك مشكلة جلدية مستمرة استشر دكتور جلدية.</p></div></section>
+
+<section class="panel" id="p-quiz"><div class="in">
+<h2>🧠 اختبر نفسك</h2><p class="sub">5 أسئلة من سهل لصعب جدًا، والأسئلة بتتغير كل مرة.</p>
+<div class="card quiz" id="qbox"><button class="btn p" id="qgo">ابدأ الاختبار</button></div></div></section>
+
+<section class="panel" id="p-game"><div class="in"><h2>🎮 الألعاب</h2><p class="sub">Games</p>
+<div class="card gm"><div class="ic">⏱️</div><div><h3>صيدلي تحت الضغط</h3>
+<p>لعبة بتحاكي ضغط الصيدلية: روشتات وعملاء ووقت بيجري. تقدر تاخد القرار الصح؟</p>
+<a class="btn p" id="gameLink" target="_blank" rel="noopener">ابدأ اللعبة</a></div></div></div></section>
+
+<section class="panel" id="p-follow"><div class="in">
+<h2>🤝 تابعني</h2><p class="sub">Follow me</p>
+<div class="soc">
+<a data-k="ig" target="_blank" rel="noopener"><span>📸</span><b>Instagram</b><small>170K+</small></a>
+<a data-k="fb" target="_blank" rel="noopener"><span>👍</span><b>Facebook</b><small>77K+</small></a>
+<a data-k="tt" target="_blank" rel="noopener"><span>🎵</span><b>TikTok</b><small>50K+</small></a>
+<a data-k="li" target="_blank" rel="noopener"><span>💼</span><b>LinkedIn</b><small>Professional</small></a>
+<a data-k="tg" target="_blank" rel="noopener"><span>✈️</span><b>Telegram</b><small>PharmaOverdose</small></a>
+</div></div></section>
+</main>
+
+<div id="cmod" hidden><div class="mbox" style="max-width:620px;text-align:start"><div id="cbody"></div><button class="btn p" id="cok">إغلاق</button></div></div>
+<div id="news" hidden><div class="mbox"><div class="ic">🔔</div><h3>آخر التحديثات</h3><div id="nlist"></div><a class="btn o" id="tgl" target="_blank" rel="noopener">✈️ اشترك على Telegram</a> <button class="btn p" id="nok">تمام</button></div></div>
+<div id="modal" hidden><div class="mbox"><div class="ic">💡</div><h3>نصيحة اليوم</h3><small id="mcat" style="color:var(--mute)"></small><p id="mtxt"></p><button class="btn p" id="mok">فهمتها ✓</button></div></div>
+
+<script>var C=(function(){var x=new XMLHttpRequest();x.open('GET','data/content.json?v='+Date.now(),false);x.send();return JSON.parse(x.responseText)})();
+
+var LINKS=C.LINKS;
+var TIPS=C.TIPS;
+var cats=[...new Set(TIPS.map(x=>x[0]))];
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+var tg=document.getElementById('tg'),chips=document.getElementById('chips'),cur='All';
+function render(){tg.innerHTML='';TIPS.filter(function(t){return cur==='All'||t[0]===cur}).forEach(function(t){var c=el('div','tcard');c.appendChild(el('small','',t[0]));c.appendChild(el('p','',t[1]));tg.appendChild(c)})}
+function chip(l,v){var b=el('button','chip',l);b.onclick=function(){cur=v;chips.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');render()};if(v==='All')b.classList.add('on');chips.appendChild(b)}
+chip('الكل','All');cats.forEach(function(c){chip(c,c)});
+var rb=el('button','chip','🎲 نصيحة عشوائية');rb.onclick=function(){var t=TIPS[Math.floor(Math.random()*TIPS.length)];tg.innerHTML='';var c=el('div','tcard');c.appendChild(el('small','',t[0]));c.appendChild(el('p','',t[1]));tg.appendChild(c);chips.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')})};chips.appendChild(rb);render();
+/* daily tip popup */
+var d=TIPS[Math.floor(Math.random()*TIPS.length)];
+document.getElementById('mcat').textContent=d[0];document.getElementById('mtxt').textContent=d[1];
+var md=document.getElementById('modal');md.hidden=false;
+document.getElementById('mok').onclick=function(){md.hidden=true};
+md.onclick=function(e){if(e.target===md)md.hidden=true};
+/* tabs */
+var P=['home','about','game','library','tips','drugs','skinhub','cosmo','skin','int','quiz','follow'];
+function go(n){if(P.indexOf(n)<0)n='home';P.forEach(function(p){var pe=document.getElementById('p-'+p);if(pe)pe.classList.toggle('on',p===n)});document.querySelectorAll('.tab').forEach(function(t){var on=t.dataset.p===n||(t.dataset.p==='skinhub'&&(n==='cosmo'||n==='skin'));t.classList.toggle('on',on);if(on&&t.scrollIntoView){try{t.scrollIntoView({inline:'center',block:'nearest'})}catch(e){}}});if(location.hash!=='#'+n)location.hash=n}
+document.querySelectorAll('.tab').forEach(function(t){t.onclick=function(){go(t.dataset.p)}});
+document.querySelectorAll('[data-go]').forEach(function(t){t.onclick=function(){go(t.dataset.go)}});
+window.addEventListener('hashchange',function(){go(location.hash.slice(1))});go(location.hash.slice(1)||'home');
+document.getElementById('gameLink').href=LINKS.game;
+document.querySelectorAll('[data-k]').forEach(function(a){var u=LINKS[a.dataset.k];if(u){a.href=u}else{a.style.display='none'}});
+document.querySelectorAll('[data-n]').forEach(function(e){var n=+e.dataset.n,s=0,st=n/50;var iv=setInterval(function(){s+=st;if(s>=n){s=n;clearInterval(iv)}e.textContent=Math.round(s).toLocaleString('en-US')+'+'},25)});
+document.getElementById('mode').onclick=function(){var r=document.documentElement,k=r.dataset.theme==='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);r.dataset.theme=k?'light':'dark'};
+/* skin care */
+var SK=C.SK;
+var skch=document.getElementById('skchips'),sktg=document.getElementById('sktg'),skc='All';
+var skcats=[...new Set(SK.map(function(x){return x[0]}))];
+function skR(){sktg.innerHTML='';SK.filter(function(t){return skc==='All'||t[0]===skc}).forEach(function(t){var c=el('div','tcard');c.appendChild(el('small','',t[0]));c.appendChild(el('b','',t[1]));c.appendChild(el('p','',t[2]));sktg.appendChild(c)})}
+function skChip(l,v){var b=el('button','chip',l);b.onclick=function(){skc=v;skch.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');skR()};if(v==='All')b.classList.add('on');skch.appendChild(b)}
+skChip('الكل','All');skcats.forEach(function(c){skChip(c,c)});skR();
+/* case library */
+var CIMG=(C&&C.CIMG)||{};function imgEl(k){var i=document.createElement('img');i.src=CIMG[k];i.alt=k;i.loading='lazy';i.style.cssText='width:100%;border-radius:14px;margin-bottom:6px;display:block';var w=document.createElement('div');w.style.marginBottom='12px';w.appendChild(i);var cp=document.createElement('small');cp.textContent='رسم توضيحي ثلاثي الأبعاد للحالة';cp.style.cssText='display:block;text-align:center;opacity:.7;font-size:.78rem';w.appendChild(cp);return w}
+var CS=C.CS;
+var csq=document.getElementById('csq'),cscat=document.getElementById('cscats'),cstg=document.getElementById('cstg'),csC='All';
+function csR(){var q=csq.value.trim().toLowerCase();cstg.innerHTML='';var n=0;CS.forEach(function(c,i){if(csC!=='All'&&c[0]!==csC)return;if(q&&(c.join(' ').toLowerCase().indexOf(q)<0))return;n++;var d=el('div','tcard ccard');d.appendChild(el('span','ci',c[3]));d.appendChild(el('small','',c[0]));d.appendChild(el('b','',c[2]));d.appendChild(el('em','',c[1]));d.onclick=function(){csOpen(c)};cstg.appendChild(d)});if(!n)cstg.appendChild(el('p','sub','مفيش نتائج. جرّب كلمة تانية.'))}
+function csOpen(c){var b=document.getElementById('cbody');b.innerHTML='';b.appendChild(CIMG[c[1]]?imgEl(c[1]):el('div','cimg','📷 صورة الحالة هتتضاف قريب'));b.appendChild(el('h3','',c[3]+' '+c[2]));var en=el('small','',c[1]);en.style.direction='ltr';en.style.display='block';b.appendChild(en);
+[['🔎 ازاي أتعرف عليها؟',c[4],''],['💊 نقاط للصيدلي والمريض',c[5],''],['🚩 متى أحوّل للدكتور؟',c[6],' red']].forEach(function(s){var d=el('div','csec'+s[2]);d.appendChild(el('b','',s[0]));d.appendChild(el('span','',s[1]));b.appendChild(d)});b.appendChild(el('p','note','محتوى تعليمي ولا يغني عن التشخيص أو الوصفة الطبية.'));document.getElementById('cmod').hidden=false}
+document.getElementById('cok').onclick=function(){document.getElementById('cmod').hidden=true};
+document.getElementById('cmod').onclick=function(e){if(e.target.id==='cmod')e.target.hidden=true};
+var ccats=[...new Set(CS.map(function(c){return c[0]}))];
+function csChip(l,v){var b=el('button','chip',l);b.onclick=function(){csC=v;cscat.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');csR()};if(v==='All')b.classList.add('on');cscat.appendChild(b)}
+csChip('الكل','All');ccats.forEach(function(c){csChip(c,c)});csq.oninput=csR;csR();
+document.querySelectorAll('#skmode .chip').forEach(function(b){b.onclick=function(){document.querySelectorAll('#skmode .chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');document.getElementById('cases').hidden=b.dataset.m!=='cases';document.getElementById('basics').hidden=b.dataset.m!=='basics'}});
+var UPX=[["2026-11-22","مكتبة حالات تعليمية في قسم البشرة 🩺"],["2026-11-22","قناة Telegram للتحديثات ✈️"]];
+document.getElementById('tgl').href=LINKS.tg;
+/* updates bell */
+var UP=C.UP;
+
+var bd=document.getElementById('bdg'),nw=document.getElementById('news');
+function seenN(){try{return +localStorage.getItem('seenN')||0}catch(e){return 0}}
+function badge(){var n=UP.length-seenN();bd.textContent=n>0?n:''}badge();
+document.getElementById('bell').onclick=function(){var s=seenN(),l=document.getElementById('nlist');l.innerHTML='';UP.forEach(function(u,i){var r=el('div','nrow'+(i>=s?' new':''));r.appendChild(el('small','',u[0]));r.appendChild(el('span','',u[1]));l.appendChild(r)});nw.hidden=false;try{localStorage.setItem('seenN',UP.length)}catch(e){}badge()};
+document.getElementById('nok').onclick=function(){nw.hidden=true};nw.onclick=function(e){if(e.target===nw)nw.hidden=true};
+/* wheel of luck */
+var INFO=C.INFO;
+var INT_=C.INT_;
+var RID=C.RID;
+var TF=C.TF;
+var SEG=[['❓','سؤال'],['💡','نصيحة'],['💊','معلومة دوائية'],['⚠️','تداخل دوائي'],['🕵️','تركاية: مين الدوا؟'],['✅','صح أم غلط'],['🧴','البشرة']];
+var SCL=['#0f8f7e','#f2a93b','#4c8bf5','#e0569a','#8a63d2','#e8704a','#2aa876'];
+function rnd(a){return a[Math.floor(Math.random()*a.length)]}
+var hm=document.querySelector('#p-home .in');hm.style.justifyContent='flex-start';
+var ws=el('section','wheelsec');
+var stp=2*Math.PI/7,sv_='';
+SEG.forEach(function(s,i){var a1=i*stp,a2=(i+1)*stp,m=(a1+a2)/2;sv_+='<path d="M0,0 L'+(100*Math.sin(a1)).toFixed(1)+','+(-100*Math.cos(a1)).toFixed(1)+' A100,100 0 0 1 '+(100*Math.sin(a2)).toFixed(1)+','+(-100*Math.cos(a2)).toFixed(1)+' Z" fill="'+SCL[i]+'" stroke="#fff" stroke-width="2"/><text x="'+(64*Math.sin(m)).toFixed(1)+'" y="'+(-64*Math.cos(m)+6).toFixed(1)+'" font-size="19" text-anchor="middle">'+s[0]+'</text>'});
+ws.innerHTML='<div class="whl"><div class="wp">▼</div><svg id="wsvg" viewBox="-104 -104 208 208"><g>'+sv_+'<circle r="13" fill="#fff"/></g></svg></div><div class="wr card" id="wres"><h3>🎡 عجلة الحظ الصيدلانية</h3><p>لفّ العجلة وشوف هتطلعلك إيه: سؤال، نصيحة، معلومة، تداخل دوائي، لغز، أو صح وغلط.</p><button class="btn p" id="wspin">لفّ العجلة 🎯</button></div>';
+hm.appendChild(ws);
+var wrot=0,wbusy=false;
+function wAgain(r){var b=el('button','btn o','لفّ تاني 🔄');b.style.marginTop='10px';b.onclick=wSpin;r.appendChild(b)}
+function wShow(k){var r=document.getElementById('wres');r.innerHTML='';r.appendChild(el('h3','',SEG[k][0]+' '+SEG[k][1]));
+if(k===0){var q=rnd(rnd(QB));r.appendChild(el('p','',q[0]));var o=q.slice(1).map(function(t,i){return {t:t,ok:i===0}}).sort(function(){return Math.random()-.5}),dn=false;o.forEach(function(x){var b=el('button','opt',x.t);b.onclick=function(){if(dn)return;dn=true;if(x.ok){b.classList.add('ok')}else{b.classList.add('bad');r.querySelectorAll('.opt').forEach(function(y,i){if(o[i].ok)y.classList.add('ok')})}};r.appendChild(b)})}
+else if(k===1){r.appendChild(el('small','',rnd(TIPS)[0]));var t=rnd(TIPS);r.lastChild.textContent=t[0];r.appendChild(el('p','',t[1]))}
+else if(k===2){r.appendChild(el('p','',rnd(INFO)))}
+else if(k===3){var d=rnd(INT_);r.appendChild(el('p','',d[0]));r.appendChild(el('p','dnote','⚠️ '+d[1]))}
+else if(k===4){var g=rnd(RID);r.appendChild(el('p','',g[0]));var rb=el('button','btn p','اكشف الإجابة');rb.onclick=function(){rb.replaceWith(el('p','',g[1]))};r.appendChild(rb)}
+else if(k===5){var f=rnd(TF);r.appendChild(el('p','',f[0]));[['صح',true],['غلط',false]].forEach(function(a){var b=el('button','btn o',a[0]);b.style.marginInlineEnd='8px';b.onclick=function(){r.querySelectorAll('.btn.o').forEach(function(z){z.remove()});r.appendChild(el('p','',(a[1]===f[1]?'✅ إجابة صح. ':'❌ إجابة غلط. ')+f[2]));wAgain(r)};r.appendChild(b)});return}
+else{var s=rnd(SK);r.appendChild(el('b','',s[1]));r.appendChild(el('p','',s[2]))}
+wAgain(r)}
+function wSpin(){if(wbusy)return;wbusy=true;var k=Math.floor(Math.random()*7),mid=(k+.5)*(360/7),cur=wrot%360,add=((360-mid)-cur+360)%360;wrot+=360*5+add;document.getElementById('wsvg').style.transform='rotate('+wrot+'deg)';var r=document.getElementById('wres');r.innerHTML='';r.appendChild(el('h3','','🎡 بتلف...'));setTimeout(function(){wbusy=false;wShow(k)},4300)}
+document.getElementById('wspin').onclick=wSpin;
+/* derm + cosmo */
+var DD=C.DD;
+var PR=C.PR;
+function mkList(root,data,render,ph){var q=el('input','srch');q.placeholder=ph;var cc=el('div','chips'),g=el('div','tg');root.appendChild(q);root.appendChild(cc);root.appendChild(g);var cur='All';function r(){var s=q.value.trim().toLowerCase();g.innerHTML='';data.forEach(function(d){if(cur!=='All'&&d[0]!==cur)return;if(s&&d.join(' ').toLowerCase().indexOf(s)<0)return;g.appendChild(render(d))})}
+function ch(l,v){var b=el('button','chip'+(v==='All'?' on':''),l);b.onclick=function(){cur=v;cc.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');r()};cc.appendChild(b)}
+ch('الكل','All');[...new Set(data.map(function(d){return d[0]}))].forEach(function(c){ch(c,c)});q.oninput=r;r()}
+var dp=document.getElementById('p-skin');dp.querySelector('h2').textContent='🩺 الأمراض الجلدية';dp.querySelector('.sub').textContent='Dermatology';
+var dtab=document.querySelector('.tab[data-p="skin"]');dtab.innerHTML='<span>🩺</span>الأمراض الجلدية';
+var mb=document.querySelectorAll('#skmode .chip');mb[0].textContent='🩺 الحالات المرضية';mb[1].textContent='💊 أدوية الجلدية';mb[1].dataset.m='drugs';
+var drw=el('div');drw.id='drugs';drw.hidden=true;document.getElementById('cases').insertAdjacentElement('afterend',drw);
+mkList(drw,DD,function(d){var c=el('div','tcard');c.appendChild(el('small','',d[0]));c.appendChild(el('b','',d[1]));c.appendChild(el('p','',d[2]));c.appendChild(el('p','dnote',d[3]));return c},'🔍 ابحث عن دوا (مثلًا: Acyclovir)');
+mb.forEach(function(b){b.onclick=function(){mb.forEach(function(x){x.classList.remove('on')});b.classList.add('on');document.getElementById('cases').hidden=b.dataset.m!=='cases';drw.hidden=b.dataset.m!=='drugs'}});
+var cp=el('section','panel');cp.id='p-cosmo';var ci=el('div','in');ci.style.justifyContent='flex-start';cp.appendChild(ci);
+ci.appendChild(el('h2','','🧴 Cosmo Skin Care'));ci.appendChild(el('p','sub','دليل المنتجات واستخداماتها، وأساسيات العناية'));
+var cm=el('div','chips'),b1=el('button','chip on','🛍️ دليل المنتجات'),b2=el('button','chip','📘 أساسيات العناية');cm.appendChild(b1);cm.appendChild(b2);ci.appendChild(cm);
+var pr=el('div');ci.appendChild(pr);var bs=document.getElementById('basics');bs.hidden=true;ci.appendChild(bs);
+mkList(pr,PR,function(d){var c=el('div','tcard');c.appendChild(el('small','',d[0]+' • '+d[1]));c.appendChild(el('b','',d[2]));c.appendChild(el('p','',d[3]));return c},'🔍 ابحث عن منتج أو مشكلة (مثلًا: Sebium)');
+b1.onclick=function(){b1.classList.add('on');b2.classList.remove('on');pr.hidden=false;bs.hidden=true};b2.onclick=function(){b2.classList.add('on');b1.classList.remove('on');pr.hidden=true;bs.hidden=false};
+document.querySelector('main').appendChild(cp);
+var ct=el('button','tab');ct.dataset.p='cosmo';ct.innerHTML='<span>🧴</span>Cosmo';ct.onclick=function(){go('cosmo')};dtab.insertAdjacentElement('beforebegin',ct);
+badge();
+/* quiz */
+var LV=['سهل','متوسط','فوق المتوسط','صعب','صعب جدًا'];
+var QB=C.QB;
+function sv(){try{return JSON.parse(localStorage.getItem('qs')||'{}')}catch(e){return {}}}
+function ss(o){try{localStorage.setItem('qs',JSON.stringify(o))}catch(e){}}
+var qz,qi,sc,qb=document.getElementById('qbox');
+function qStart(){var seen=sv();qz=QB.map(function(L,li){var s=seen[li]||[];var av=L.map(function(_,i){return i}).filter(function(i){return s.indexOf(i)<0});if(!av.length){s=[];av=L.map(function(_,i){return i})}var p=av[Math.floor(Math.random()*av.length)];s.push(p);seen[li]=s;return L[p]});ss(seen);qi=0;sc=0;qShow()}
+function qShow(){var q=qz[qi];qb.innerHTML='';var h=el('div','qh');h.appendChild(el('span','','سؤال '+(qi+1)+' من 5'));h.appendChild(el('span','',LV[qi]));qb.appendChild(h);
+var bar=el('div','qbar'),i2=el('i');i2.style.width=(qi*20)+'%';bar.appendChild(i2);qb.appendChild(bar);qb.appendChild(el('h3','',q[0]));
+var o=q.slice(1).map(function(t,i){return {t:t,ok:i===0}}).sort(function(){return Math.random()-.5}),done=false;
+o.forEach(function(x){var b=el('button','opt',x.t);b.onclick=function(){if(done)return;done=true;if(x.ok){sc++;b.classList.add('ok')}else{b.classList.add('bad');qb.querySelectorAll('.opt').forEach(function(y,k){if(o[k].ok)y.classList.add('ok')})}
+var n=el('button','btn p',qi<4?'السؤال التالي':'شوف نتيجتك');n.onclick=function(){qi++;qi<5?qShow():qEnd()};qb.appendChild(n)};qb.appendChild(b)})}
+function qEnd(){qb.innerHTML='';var r=el('div','qres');r.appendChild(el('b','',sc+' من 5'));var m=['ابدأ بمراجعة الأساسيات وجرّب تاني.','محتاج مراجعة بسيطة.','مستواك مقبول.','جيد جدًا!','ممتاز، صيدلي بجد! 👏','ممتاز، صيدلي بجد! 👏'][sc];r.appendChild(el('p','',m));var b=el('button','btn p','جرّب بأسئلة جديدة');b.onclick=qStart;r.appendChild(b);qb.appendChild(r)}
+/* ===== v2 additions ===== */
+(function(){
+var css='.dsec{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}.dotd{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;border-radius:20px;padding:22px}.dotd small{opacity:.85;display:block}.dotd h3{margin:2px 0;font-size:1.6rem;direction:ltr;text-align:right}.dotd p{margin:8px 0 0}.lt h3{margin:0 0 10px;color:var(--brand)}.lt a{display:flex;gap:10px;align-items:center;background:var(--soft);border-radius:12px;padding:10px 14px;margin-bottom:8px;transition:.2s}.lt a:hover{background:var(--brand);color:#fff}.lt a span{font-size:1.4rem}.lt a small{display:block;opacity:.75}.shr{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.shr .btn{padding:7px 16px;font-size:.92rem}.ft{flex:none;text-align:center;font-size:.8rem;color:var(--mute);padding:6px 10px;border-top:1px solid var(--line);background:var(--card)}.ft a{color:var(--brand);cursor:pointer;text-decoration:underline}.sev{border-radius:14px;padding:14px 16px;margin-top:14px}.sev.Major{background:#fde8e6;color:#7a1d17;border-inline-start:6px solid #c8453d}.sev.Moderate{background:#fff3dc;color:#6b4a0a;border-inline-start:6px solid #f2a93b}.sev.Minor{background:#e3effd;color:#173f73;border-inline-start:6px solid #4c8bf5}.sev.None{background:var(--soft);border-inline-start:6px solid var(--brand)}.sev b{display:block;font-size:1.1rem}.ipick{display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}.ipick .srch{margin:0;direction:ltr;text-align:left}.ipick span{font-size:1.4rem;color:var(--mute)}.iex{margin:12px 0 0}#dmod{position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:20;padding:20px}#dmod[hidden]{display:none}@media(max-width:800px){.dsec{grid-template-columns:1fr}.ipick{grid-template-columns:1fr}.ipick span{text-align:center}}';
+var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+
+/* logo */
+document.querySelector('.logo').innerHTML='<svg viewBox="0 0 32 32" width="26" height="26" style="vertical-align:middle;margin-inline-end:6px"><rect width="32" height="32" rx="9" fill="#0f8f7e"/><path d="M14 7h4v7h7v4h-7v7h-4v-7H7v-4h7z" fill="#fff"/></svg>صيدلي في جيبك';
+
+/* more quiz questions */
+
+/* share result */
+qEnd=function(){qb.innerHTML='';var r=el('div','qres');r.appendChild(el('b','',sc+' من 5'));
+var m=['ابدأ بمراجعة الأساسيات وجرّب تاني.','محتاج مراجعة بسيطة.','مستواك مقبول.','جيد جدًا!','ممتاز، صيدلي بجد! 👏','ممتاز، صيدلي بجد! 👏'][sc];r.appendChild(el('p','',m));
+var txt='جبت '+sc+' من 5 في اختبار الصيدلة عند د. السيد إسماعيل 💊 جرّب تتحداني!',url=location.href.split('#')[0],row=el('div','shr');
+[['📲 واتساب','https://wa.me/?text='+encodeURIComponent(txt+' '+url)],['✈️ تيليجرام','https://t.me/share/url?url='+encodeURIComponent(url)+'&text='+encodeURIComponent(txt)]].forEach(function(s){var a=el('a','btn o',s[0]);a.href=s[1];a.target='_blank';a.rel='noopener';row.appendChild(a)});
+var cp=el('button','btn o','📋 انسخ النتيجة');cp.onclick=function(){try{navigator.clipboard.writeText(txt+' '+url).then(function(){cp.textContent='تم النسخ ✓'},function(){cp.textContent='النسخ مش متاح هنا'})}catch(e){cp.textContent='النسخ مش متاح هنا'}};row.appendChild(cp);
+r.appendChild(row);var b=el('button','btn p','جرّب بأسئلة جديدة');b.onclick=qStart;r.appendChild(b);qb.appendChild(r)};
+
+/* drug of the day + latest content */
+var DOTD=[['Paracetamol','Analgesic / Antipyretic','للألم وخفض الحرارة.','الحد الأقصى للبالغين 4 جرام يوميًا من كل المصادر، وانتبه لأدوية البرد المركبة.'],['Ibuprofen','NSAID','للألم والالتهاب والحرارة.','بعد الأكل، وحذر مع القرحة ومشاكل الكلى وآخر الحمل.'],['Amoxicillin','Penicillin antibiotic','التهابات بكتيرية شائعة.','ممنوع لو عندك حساسية من Penicillin، وكمّل المدة كاملة.'],['Omeprazole','PPI','حموضة وقرحة المعدة.','الأفضل قبل الفطار بنص ساعة.'],['Metformin','Biguanide','السكر النوع التاني.','مع أو بعد الأكل لتقليل اضطراب المعدة.'],['Atorvastatin','Statin','خفض الكوليسترول.','بلّغ الدكتور لو حسّيت بألم عضلات غير مبرر.'],['Amlodipine','Calcium channel blocker','الضغط والذبحة.','ممكن يسبب ورم في الكاحلين.'],['Salbutamol','Short-acting beta-2 agonist','أزمة الربو.','لو بتحتاجه كتير يبقى الربو مش متحكم فيه، روح للدكتور.'],['Levothyroxine','Thyroid hormone','قصور الغدة الدرقية.','على الريق، وباعده عن الكالسيوم والحديد 4 ساعات.'],['Warfarin','Anticoagulant','منع الجلطات.','محتاج متابعة INR وتثبيت الأكل الغني بفيتامين K.'],['Loratadine','Antihistamine','حساسية الأنف والأرتيكاريا.','غالبًا مش بيسبب نعاس.'],['Azithromycin','Macrolide antibiotic','التهابات الجهاز التنفسي وغيرها.','ممكن يطوّل QT عند بعض المرضى.'],['Furosemide','Loop diuretic','احتباس السوائل وفشل القلب.','ممكن يسبب نقص بوتاسيوم، تابع التحاليل.'],['Insulin','Hormone','علاج السكر.','اتبع تعليمات الحفظ، وغيّر أماكن الحقن.']];
+var dd=DOTD[Math.floor(Date.now()/864e5)%DOTD.length];
+var LATEST=C.LATEST;/* [{i:'📸',t:'عنوان الفيديو',p:'Instagram',u:'لينك'}] */
+var LT=LATEST.length?LATEST:[{i:'📸',t:'شاهد آخر الفيديوهات',p:'Instagram',u:LINKS.ig},{i:'👍',t:'تابع الصفحة',p:'Facebook',u:LINKS.fb},{i:'✈️',t:'قناة التحديثات',p:'Telegram',u:LINKS.tg},{i:'🎵',t:'فيديوهات قصيرة',p:'TikTok',u:LINKS.tt}].filter(function(x){return x.u});
+var sec=el('section','dsec');
+var a=el('div','dotd');a.appendChild(el('small','','💊 دواء اليوم'));a.appendChild(el('h3','',dd[0]));a.appendChild(el('small','',dd[1]));a.appendChild(el('p','','📌 '+dd[2]));a.appendChild(el('p','','⚠️ '+dd[3]));sec.appendChild(a);
+var b=el('div','card lt');b.appendChild(el('h3','','🎬 أحدث المحتوى'));
+LT.forEach(function(x){var l=el('a');l.href=x.u;l.target='_blank';l.rel='noopener';l.appendChild(el('span','',x.i));var d=el('div');d.appendChild(el('b','',x.t));d.appendChild(el('small','',x.p));l.appendChild(d);b.appendChild(l)});
+sec.appendChild(b);hm.insertBefore(sec,ws);
+
+/* drug interactions checker */
+var PAIRS=C.PAIRS;
+var seen={},names=[];PAIRS.forEach(function(p){[p[0],p[1]].forEach(function(n){if(!seen[n]){seen[n]=1;names.push(n)}})});names.sort();
+var ip=el('section','panel');ip.id='p-int';var ii=el('div','in');ii.style.justifyContent='flex-start';ip.appendChild(ii);
+ii.appendChild(el('h2','','🧪 فاحص التداخلات الدوائية'));ii.appendChild(el('p','sub','اكتب أو اختار دوائين وشوف التداخل بينهم'));
+var card=el('div','card');card.style.maxWidth='720px';var dl=document.createElement('datalist');dl.id='dlist';names.forEach(function(n){var o=document.createElement('option');o.value=n;dl.appendChild(o)});card.appendChild(dl);
+var pk=el('div','ipick'),i1=el('input','srch'),i2=el('input','srch');i1.setAttribute('list','dlist');i2.setAttribute('list','dlist');i1.placeholder='الدوا الأول';i2.placeholder='الدوا التاني';pk.appendChild(i1);pk.appendChild(el('span','','+'));pk.appendChild(i2);card.appendChild(pk);
+var go_=el('button','btn p','افحص التداخل');go_.style.marginTop='14px';card.appendChild(go_);
+var ex=el('div','chips iex');[['Warfarin','Ibuprofen'],['Sildenafil','Nitroglycerin'],['Ciprofloxacin','Antacids'],['Tramadol','Fluoxetine']].forEach(function(p){var c=el('button','chip',p[0]+' + '+p[1]);c.onclick=function(){i1.value=p[0];i2.value=p[1];chk()};ex.appendChild(c)});card.appendChild(ex);
+var out=el('div');card.appendChild(out);card.appendChild(el('p','note','القائمة محدودة. عدم ظهور تداخل مش معناه إن الجمع آمن، اسأل الصيدلي أو الدكتور دايمًا.'));ii.appendChild(card);
+function chk(){var A=i1.value.trim().toLowerCase(),B=i2.value.trim().toLowerCase();out.innerHTML='';if(!A||!B){out.appendChild(el('div','sev None','اكتب أو اختار دوائين.'));return}
+var f=PAIRS.filter(function(p){var x=p[0].toLowerCase(),y=p[1].toLowerCase();return (x===A&&y===B)||(x===B&&y===A)})[0];
+if(f){var L={Major:'خطير: تجنّب الجمع إلا بإشراف الدكتور',Moderate:'متوسط: محتاج حذر ومتابعة',Minor:'بسيط'};var d=el('div','sev '+f[2]);d.appendChild(el('b','',L[f[2]]));d.appendChild(el('span','',f[0]+' + '+f[1]+': '+f[3]));out.appendChild(d)}
+else{var known=names.map(function(n){return n.toLowerCase()});var m=(known.indexOf(A)<0||known.indexOf(B)<0)?'واحد من الدوائين مش في القائمة حاليًا.':'مفيش تداخل مسجّل بين الدوائين في القائمة.';out.appendChild(el('div','sev None',m+' ده مش معناه إنه آمن، اسأل الصيدلي.'))}}
+go_.onclick=chk;window.__PAIRS=PAIRS;document.querySelector('main').appendChild(ip);
+var it=el('button','tab');it.dataset.p='int';it.innerHTML='<span>🧪</span>تداخلات';it.onclick=function(){go('int')};document.querySelector('.tab[data-p="quiz"]').insertAdjacentElement('beforebegin',it);
+
+/* contact card */
+var CONTACT=C.CONTACT;
+var sc_=document.querySelector('#p-follow .soc');
+if(CONTACT.wa){var w=el('a');w.href='https://wa.me/'+CONTACT.wa;w.target='_blank';w.rel='noopener';w.innerHTML='<span>💬</span><b>WhatsApp</b><small>تواصل معايا</small>';sc_.appendChild(w)}
+if(CONTACT.mail){var e=el('a');e.href='mailto:'+CONTACT.mail;e.innerHTML='<span>📩</span><b>Email</b><small>'+CONTACT.mail+'</small>';sc_.appendChild(e)}
+
+/* disclaimer */
+var dm=el('div');dm.id='dmod';dm.hidden=true;var db=el('div','mbox');db.style.textAlign='start';db.style.maxWidth='560px';
+db.appendChild(el('h3','','⚕️ إخلاء مسؤولية طبي'));
+['المحتوى في الموقع للتوعية والتعليم العام، ولا يغني عن استشارة الطبيب أو الصيدلي.','ماتبدأش ولا توقف أي دوا من غير استشارة مختص.','فاحص التداخلات والكويز والعجلة أدوات تعليمية بقائمة محدودة، وعدم ظهور تداخل لا يعني الأمان.','في الطوارئ (صعوبة تنفس، تورم الوش أو اللسان، نزيف شديد) اتصل بالإسعاف فورًا.','آخر تحديث للمحتوى: نوفمبر 2026.'].forEach(function(t){var p=el('p','',t);p.style.fontSize='1rem';p.style.fontWeight='400';p.style.margin='0 0 10px';db.appendChild(p)});
+var dk=el('button','btn p','تمام');dk.onclick=function(){dm.hidden=true};db.appendChild(dk);dm.appendChild(db);dm.onclick=function(e){if(e.target===dm)dm.hidden=true};document.body.appendChild(dm);
+var ft=el('footer','ft');ft.appendChild(document.createTextNode('© 2026 د. السيد إسماعيل • '));var fa=el('a','','إخلاء مسؤولية طبي');fa.onclick=function(){dm.hidden=false};ft.appendChild(fa);document.querySelector('main').insertAdjacentElement('afterend',ft);
+
+badge();
+})();
+
+/* ===== v3: skin hub + wheel modal ===== */
+(function(){
+var css='#wmod{position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:25;padding:16px;backdrop-filter:blur(4px)}#wmod[hidden]{display:none}#wmod .mbox{max-width:780px;max-height:92vh;overflow:auto;text-align:start;position:relative}#wmod .wheelsec{margin:0;padding:0}.wx{position:absolute;top:8px;inset-inline-start:12px;border:0;background:none;font-size:1.5rem;cursor:pointer;color:var(--mute);z-index:3}#wbtn.pls{animation:pls 2s infinite}@keyframes pls{0%,100%{box-shadow:0 0 0 0 rgba(242,169,59,.7)}50%{box-shadow:0 0 0 9px rgba(242,169,59,0)}}.sk2{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:820px}.sk2 .card{cursor:pointer;text-align:center;transition:.2s;padding:34px 20px}.sk2 .card:hover{transform:translateY(-4px);border-color:var(--brand)}.sk2 .card .ic{font-size:3rem}.sk2 .card h3{margin:6px 0 4px;color:var(--brand)}.sk2 .card p{margin:0;color:var(--mute)}.bk{margin-bottom:12px}@media(max-width:800px){.sk2{grid-template-columns:1fr}}';
+var st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
+
+/* wheel -> small icon in header + modal */
+var wm=el('div');wm.id='wmod';wm.hidden=true;var wb=el('div','mbox');var x=el('button','wx','✕');x.setAttribute('aria-label','إغلاق');
+x.onclick=function(){wm.hidden=true};wm.onclick=function(e){if(e.target===wm)wm.hidden=true};
+wb.appendChild(x);wb.appendChild(ws);wm.appendChild(wb);document.body.appendChild(wm);
+var wbtn=el('button','mode pls','🎡');wbtn.id='wbtn';wbtn.title='عجلة الحظ';wbtn.setAttribute('aria-label','عجلة الحظ');
+try{if(localStorage.getItem('wseen'))wbtn.classList.remove('pls')}catch(e){}
+wbtn.onclick=function(){wm.hidden=false;wbtn.classList.remove('pls');try{localStorage.setItem('wseen','1')}catch(e){}};
+document.getElementById('bell').insertAdjacentElement('beforebegin',wbtn);
+
+/* skin hub */
+var sp=el('section','panel');sp.id='p-skinhub';var si=el('div','in');si.style.justifyContent='flex-start';sp.appendChild(si);
+si.appendChild(el('h2','','🧴 البشرة'));si.appendChild(el('p','sub','اختار اللي عايز تتعلمه'));
+var g=el('div','sk2');
+[['🧴','Cosmo Skin Care','دليل المنتجات وأساسيات العناية بالبشرة','cosmo'],['🩺','الأمراض الجلدية','حالات تعليمية وأدوية الجلدية','skin']].forEach(function(c){var d=el('div','card');d.appendChild(el('div','ic',c[0]));d.appendChild(el('h3','',c[1]));d.appendChild(el('p','',c[2]));d.onclick=function(){go(c[3])};g.appendChild(d)});
+si.appendChild(g);document.querySelector('main').appendChild(sp);
+['cosmo','skin'].forEach(function(k){var inn=document.querySelector('#p-'+k+' .in');var b=el('button','chip bk','→ رجوع للبشرة');b.onclick=function(){go('skinhub')};inn.insertBefore(b,inn.firstChild);var t=document.querySelector('.tab[data-p="'+k+'"]');if(t)t.style.display='none'});
+var ht=el('button','tab');ht.dataset.p='skinhub';ht.innerHTML='<span>🧴</span>البشرة';ht.onclick=function(){go('skinhub')};
+document.querySelector('.tab[data-p="cosmo"]').insertAdjacentElement('beforebegin',ht);
+})();
+
+/* ===== v4: drugs library (OTC) ===== */
+(function(){
+var DIMG=C.DIMG;
+
+var DR=C.DR;
+var dp=el('section','panel');dp.id='p-drugs';var di=el('div','in');di.style.justifyContent='flex-start';dp.appendChild(di);
+di.appendChild(el('h2','','💊 مكتبة الأدوية (OTC)'));di.appendChild(el('p','sub','أدوية الزكام والحساسية: الأسماء التجارية وصور العلب'));
+var inf=el('div','card');inf.style.marginBottom='14px';
+['المزيلات الموضعية للاحتقان (Afrin وOtrivin وغيرهم) ماتزيدش مدتها عن 3-5 أيام.','أدوية البرد المركبة بتحتوي غالبًا على مزيل احتقان (Pseudoephedrine / Phenylephrine): مش لمرضى الضغط المرتفع أو السكر أو فرط الغدة الدرقية أو اللي بياخدوا Beta blockers، إلا باستشارة الدكتور.','مضادات الهيستامين من الجيل الأول بتسبب نعاس وجفاف، ومش مناسبة لمرضى الجلوكوما أو تضخم البروستاتا. الجيل الثاني أقل تسكينًا.'].forEach(function(t){var p=el('p','',t);p.style.margin='0 0 8px';inf.appendChild(p)});di.appendChild(inf);
+var dl=el('div');di.appendChild(dl);
+mkList(dl,DR,function(d){var c=el('div','tcard');var im=document.createElement('img');im.src=DIMG[d[2]];im.alt=d[1];im.loading='lazy';im.style.cssText='width:100%;height:150px;object-fit:contain;background:#fff;border-radius:12px;border:1px solid var(--line)';c.appendChild(im);c.appendChild(el('small','',d[0]));c.appendChild(el('b','',d[1]));c.appendChild(el('p','dnote',d[3]));return c},'🔍 ابحث عن دوا (مثلًا: Claritin)');
+document.querySelector('main').appendChild(dp);
+var dt=el('button','tab');dt.dataset.p='drugs';dt.innerHTML='<span>💊</span>الأدوية';dt.onclick=function(){go('drugs')};
+document.querySelector('.tab[data-p="skinhub"]').insertAdjacentElement('beforebegin',dt);
+badge();
+})();
+
+/* ===== v4: cosmo gallery, drug-of-the-day icon, richer content ===== */
+(function(){
+var d=C.PGDATA;
+var PG=d.PG,PGI=d.PGI,GB=d.GB,GC=d.GC;window.__PG=d;
+var st=document.createElement('style');st.textContent='.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.gcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px;text-align:center;transition:.2s}.gcard:hover{transform:translateY(-3px);border-color:var(--brand)}.gcard img{width:100%;height:130px;object-fit:contain;background:#fff;border-radius:10px;display:block}.gcard b{display:block;font-size:.9rem;margin-top:6px;direction:ltr;line-height:1.35}.gcard small{color:var(--mute);display:block}.gtop{display:grid;grid-template-columns:1fr 220px;gap:10px;margin-bottom:10px}.gtop .srch{margin:0}#dtmod{position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:25;padding:16px;backdrop-filter:blur(4px)}#dtmod[hidden]{display:none}#dtmod .mbox{max-width:560px;max-height:92vh;overflow:auto;text-align:start;position:relative;padding:0}.dth{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;padding:22px 24px}.dth small{opacity:.85;display:block}.dth h3{margin:2px 0;font-size:1.8rem;color:#fff;direction:ltr;text-align:right}.dtb{padding:16px 22px 22px}.dtb .csec p,.dtb .csec span{font-weight:400;font-size:1rem;margin:0}.dsec{grid-template-columns:1fr!important}.lt{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.lt h3{flex-basis:100%;margin:0}.lt a{flex:1;min-width:170px;margin:0!important}#dbtn.pls{animation:pls 2s infinite}@media(max-width:800px){.gtop{grid-template-columns:1fr}}';
+document.head.appendChild(st);
+/* --- gallery in Cosmo --- */
+var ci=document.querySelector('#p-cosmo .in');var cm=ci.querySelector('.chips');var btns=cm.querySelectorAll('.chip');var b1=btns[0],b2=btns[1];var pr=cm.nextElementSibling,bs=document.getElementById('basics');
+b1.textContent='📋 دليل الاستخدام';
+var b0=el('button','chip on','🛍️ معرض المنتجات');cm.insertBefore(b0,b1);b1.classList.remove('on');
+var gal=el('div');cm.insertAdjacentElement('afterend',gal);
+var top=el('div','gtop'),q=el('input','srch');q.placeholder='🔍 ابحث عن منتج (مثلًا: Sebium)';var sel=document.createElement('select');sel.className='srch';
+var o0=document.createElement('option');o0.value='All';o0.textContent='كل البراندات';sel.appendChild(o0);GB.forEach(function(b,i){var o=document.createElement('option');o.value=i;o.textContent=b;sel.appendChild(o)});
+top.appendChild(q);top.appendChild(sel);gal.appendChild(top);
+var cc=el('div','chips'),gg=el('div','gg'),more=el('button','btn o','عرض المزيد');more.style.margin='16px auto';more.style.display='none';
+gal.appendChild(cc);gal.appendChild(gg);gal.appendChild(more);
+var cat='All',lim=48;
+function r(){var s=q.value.trim().toLowerCase(),L=[];PG.forEach(function(p,i){if(cat!=='All'&&p[1]!==cat)return;if(sel.value!=='All'&&p[0]!==+sel.value)return;if(s&&(p[2]+' '+GB[p[0]]).toLowerCase().indexOf(s)<0)return;L.push(i)});
+gg.innerHTML='';L.slice(0,lim).forEach(function(i){var p=PG[i],c=el('div','gcard'),im=document.createElement('img');im.src=PGI[i];im.alt=p[2];im.loading='lazy';c.appendChild(im);c.appendChild(el('b','',p[2]));c.appendChild(el('small','',GB[p[0]]+' • '+GC[p[1]]));gg.appendChild(c)});
+if(!L.length)gg.appendChild(el('p','sub','مفيش نتائج. جرّب كلمة تانية.'));more.style.display=L.length>lim?'block':'none';more.textContent='عرض المزيد ('+(L.length-lim)+')'}
+function chip(l,v){var b=el('button','chip'+(v==='All'?' on':''),l);b.onclick=function(){cat=v;lim=48;cc.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');r()};cc.appendChild(b)}
+chip('الكل','All');GC.forEach(function(c,i){chip(c,i)});
+q.oninput=function(){lim=48;r()};sel.onchange=function(){lim=48;r()};more.onclick=function(){lim+=48;r()};r();
+pr.hidden=true;bs.hidden=true;
+[b0,b1,b2].forEach(function(b){b.onclick=function(){[b0,b1,b2].forEach(function(x){x.classList.remove('on')});b.classList.add('on');gal.hidden=b!==b0;pr.hidden=b!==b1;bs.hidden=b!==b2}});
+
+/* --- drug of the day: header icon + modal --- */
+var D2=C.D2;
+var dd=D2[Math.floor(Date.now()/864e5)%D2.length];window.__D2=D2;
+var dm=el('div');dm.id='dtmod';dm.hidden=true;var db=el('div','mbox');var x=el('button','wx','✕');x.onclick=function(){dm.hidden=true};dm.onclick=function(e){if(e.target===dm)dm.hidden=true};
+var hh=el('div','dth');hh.appendChild(el('small','','💊 دواء اليوم'));hh.appendChild(el('h3','',dd[0]));hh.appendChild(el('small','',dd[1]));
+var bd=el('div','dtb');[['⚙️ آلية العمل',dd[2]],['📌 الاستخدام',dd[3]],['🥣 طريقة الاستخدام',dd[4]],['💡 نصيحة',dd[5]],['⚠️ تحذيرات',dd[6]]].forEach(function(s,i){var c=el('div','csec'+(i===4?' red':''));c.appendChild(el('b','',s[0]));c.appendChild(el('span','',s[1]));bd.appendChild(c)});
+bd.appendChild(el('p','note','للتوعية العامة، والجرعة بتحددها الدكتور أو الصيدلي حسب حالتك.'));
+db.appendChild(x);db.appendChild(hh);db.appendChild(bd);dm.appendChild(db);document.body.appendChild(dm);
+var dbtn=el('button','mode pls','💊');dbtn.id='dbtn';dbtn.title='دواء اليوم';dbtn.setAttribute('aria-label','دواء اليوم');
+try{if(localStorage.getItem('dseen')===String(Math.floor(Date.now()/864e5)))dbtn.classList.remove('pls')}catch(e){}
+dbtn.onclick=function(){dm.hidden=false;dbtn.classList.remove('pls');try{localStorage.setItem('dseen',String(Math.floor(Date.now()/864e5)))}catch(e){}};
+document.getElementById('wbtn').insertAdjacentElement('beforebegin',dbtn);
+var oldd=document.querySelector('.dsec .dotd');if(oldd)oldd.remove();
+
+/* --- more quiz questions --- */
+badge();
+})();
+
+/* ===== v5: OTC library rebuild, routine builder, product handling guide ===== */
+(function(){
+var OT=C.OT;
+var CN=C.CN;
+/* collect old cards */
+var di=document.querySelector('#p-drugs .in');
+var old=[];document.querySelectorAll('#p-drugs .tcard').forEach(function(c){var im=c.querySelector('img');old.push(['Cold, Flu & Allergy',c.querySelector('b').textContent,c.querySelector('.dnote').textContent,im.src])});
+var ALL=old.concat(OT.map(function(o){return [o[0],o[1],o[2],o[3]]}));
+di.removeChild(di.lastElementChild);
+di.querySelector('.sub').textContent='أدوية الصيدلية الشائعة (OTC) بالأسماء التجارية وصور العلب';
+var q=el('input','srch');q.placeholder='🔍 ابحث عن دوا (مثلًا: Panadol أو Nexium)';var cc=el('div','chips'),tp=el('div','card'),gg=el('div','gg');tp.style.margin='0 0 12px';tp.hidden=true;
+di.appendChild(q);di.appendChild(cc);di.appendChild(tp);di.appendChild(gg);
+var cats=[];ALL.forEach(function(a){if(cats.indexOf(a[0])<0)cats.push(a[0])});var cur='All',lim=60;
+var more=el('button','btn o','عرض المزيد');more.style.margin='16px auto';more.style.display='none';di.appendChild(more);
+function r(){var s=q.value.trim().toLowerCase(),L=ALL.filter(function(a){return (cur==='All'||a[0]===cur)&&(!s||(a[1]+' '+a[2]).toLowerCase().indexOf(s)>=0)});
+tp.hidden=cur==='All'||!CN[cur];tp.textContent=CN[cur]||'';gg.innerHTML='';
+L.slice(0,lim).forEach(function(a){var c=el('div','gcard'),im=document.createElement('img');im.src=a[3];im.alt=a[1];im.loading='lazy';c.appendChild(im);c.appendChild(el('b','',a[1]));c.appendChild(el('small','',a[2]||a[0]));gg.appendChild(c)});
+if(!L.length)gg.appendChild(el('p','sub','مفيش نتائج.'));more.style.display=L.length>lim?'block':'none';more.textContent='عرض المزيد ('+(L.length-lim)+')'}
+function ch(l,v){var b=el('button','chip'+(v==='All'?' on':''),l);b.onclick=function(){cur=v;lim=60;cc.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');r()};cc.appendChild(b)}
+ch('الكل','All');cats.forEach(function(c){ch(c,c)});q.oninput=function(){lim=60;r()};more.onclick=function(){lim+=60;r()};r();
+
+/* ---- routine builder + handling guide in Cosmo ---- */
+var D=window.__PG;if(!D)return;var PG=D.PG,PGI=D.PGI,GB=D.GB;
+var cm=document.querySelector('#p-cosmo .in .chips');var gal=cm.nextElementSibling,pr=gal.nextElementSibling,bs=document.getElementById('basics');
+var base=cm.querySelectorAll(':scope > .chip');
+function pick(cs,ks,n){var out=[],used={};for(var i=0;i<PG.length&&out.length<n;i++){var p=PG[i];if(cs.indexOf(p[1])<0)continue;var nm=p[2].toLowerCase();if(ks&&!ks.some(function(k){return nm.indexOf(k)>=0}))continue;if(used[p[0]])continue;used[p[0]]=1;out.push(i)}
+for(var j=0;j<PG.length&&out.length<n;j++){var p2=PG[j];if(cs.indexOf(p2[1])<0||out.indexOf(j)>=0)continue;var nm2=p2[2].toLowerCase();if(ks&&!ks.some(function(k){return nm2.indexOf(k)>=0}))continue;out.push(j)}return out}
+var CL=[2,1],MO=[3];
+var R=C.R;
+var rt=el('div');rt.hidden=true;var rc=el('div','chips'),rout=el('div');rt.appendChild(el('p','sub','اختار نوع بشرتك أو مشكلتك وهتطلعلك روتين صباحي ومسائي مع منتجات مقترحة من المعرض'));rt.appendChild(rc);rt.appendChild(rout);
+function stepCard(title,steps){var c=el('div','card');c.appendChild(el('h3','',title));c.querySelector('h3').style.color='var(--brand)';steps.forEach(function(s,i){var d=el('div','csec');d.appendChild(el('b','',(i+1)+'. '+s[0]));d.appendChild(el('span','',s[1]));var ix=pick(s[2],s[3],4);if(ix.length){var row=el('div');row.style.cssText='display:flex;gap:8px;overflow-x:auto;margin-top:8px;padding-bottom:4px';ix.forEach(function(i2){var t=el('div');t.style.cssText='flex:none;width:78px;text-align:center;font-size:.7rem;direction:ltr';var im=document.createElement('img');im.src=PGI[i2];im.alt=PG[i2][2];im.style.cssText='width:78px;height:70px;object-fit:contain;background:#fff;border-radius:8px';t.appendChild(im);t.appendChild(el('div','',PG[i2][2].slice(0,22)));row.appendChild(t)});d.appendChild(row)}c.appendChild(d)});return c}
+function showR(k){var x=R[k];rout.innerHTML='';var g=el('div','sk2');g.style.maxWidth='none';g.appendChild(stepCard('☀️ روتين الصباح',x.am));g.appendChild(stepCard('🌙 روتين المساء',x.pm));rout.appendChild(g);
+var tc=el('div','card');tc.style.marginTop='14px';tc.appendChild(el('h3','','💡 نصايح لبشرة '+x.l));tc.querySelector('h3').style.color='var(--brand)';x.tips.forEach(function(t){var p=el('p','',t);p.style.margin='0 0 6px';tc.appendChild(p)});rout.appendChild(tc)}
+window.__R=R;Object.keys(R).forEach(function(k,i){var b=el('button','chip'+(i===0?' on':''),R[k].l);b.onclick=function(){rc.querySelectorAll('.chip').forEach(function(x){x.classList.remove('on')});b.classList.add('on');showR(k)};rc.appendChild(b)});showR('oily');
+
+var HG=C.HG;
+var HC=C.HC;
+var hd=el('div');hd.hidden=true;var hg=el('div','tg');HG.forEach(function(h){var c=el('div','tcard');c.appendChild(el('b','',h[0]));c.appendChild(el('p','',h[1]));hg.appendChild(c)});hd.appendChild(el('p','sub','إزاي تستخدم كل نوع منتج صح'));hd.appendChild(hg);var hh=el('h3','','⚠️ قواعد مهمة');hh.style.cssText='margin:20px 0 10px;color:var(--brand)';hd.appendChild(hh);var hg2=el('div','tg');HC.forEach(function(h){var c=el('div','tcard');c.appendChild(el('b','',h[0]));c.appendChild(el('p','',h[1]));hg2.appendChild(c)});hd.appendChild(hg2);
+bs.insertAdjacentElement('afterend',rt);rt.insertAdjacentElement('afterend',hd);
+var r0=el('button','chip','🗓️ بناء روتين'),r1=el('button','chip','📖 التعامل مع المنتجات');cm.appendChild(r0);cm.appendChild(r1);
+var btns=[base[0],base[1],base[2],r0,r1],boxes=[gal,pr,bs,rt,hd];
+btns.forEach(function(b,i){b.onclick=function(){btns.forEach(function(x){x.classList.remove('on')});b.classList.add('on');boxes.forEach(function(bx,j){bx.hidden=j!==i})}});
+badge();
+})();
+
+/* ===== v6: AI assistant chat (persona, transparent) ===== */
+(function(){
+var CONFIG=C.CONFIG;
+var avatar=(document.querySelector('.photo img')||{}).src||'';
+var st=document.createElement('style');st.textContent='#chbtn{position:fixed;inset-inline-end:16px;bottom:48px;z-index:15;display:flex;align-items:center;gap:8px;background:var(--brand);color:#fff;border:0;border-radius:99px;padding:5px 14px 5px 5px;box-shadow:0 8px 24px rgba(15,143,126,.45);cursor:pointer;font-family:inherit;font-weight:600;font-size:.9rem}#chbtn img{width:38px;height:38px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #fff}#chbtn i{position:absolute;top:2px;inset-inline-start:2px;width:11px;height:11px;border-radius:50%;background:#3ddc84;border:2px solid #fff}#chat{position:fixed;inset:0;background:rgba(5,20,18,.55);z-index:26;display:flex;align-items:flex-end;justify-content:center;padding:0}#chat[hidden]{display:none}.chbox{background:var(--bg);width:100%;max-width:520px;height:min(86vh,720px);border-radius:22px 22px 0 0;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 -10px 40px rgba(0,0,0,.3)}.chh{background:linear-gradient(135deg,var(--brand),var(--brand2));color:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px}.chh img{width:44px;height:44px;border-radius:50%;object-fit:cover;object-position:50% 20%;border:2px solid #fff}.chh b{display:block}.chh small{opacity:.9}.chh button{margin-inline-start:auto;border:0;background:rgba(255,255,255,.2);color:#fff;border-radius:50%;width:32px;height:32px;cursor:pointer;font-size:1rem}.chm{flex:1;overflow:auto;padding:14px;display:flex;flex-direction:column;gap:10px}.msg{max-width:86%;padding:10px 14px;border-radius:16px;line-height:1.7;white-space:pre-wrap}.msg.bot{background:var(--card);border:1px solid var(--line);align-self:flex-start;border-end-start-radius:4px}.msg.me{background:var(--brand);color:#fff;align-self:flex-end;border-end-end-radius:4px}.msg.alert{background:#fde8e6;color:#7a1d17;border:1px solid #c8453d}.chs{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 8px}.chs .chip{font-size:.82rem;padding:4px 12px}.chi{display:flex;gap:8px;padding:10px 12px;border-top:1px solid var(--line);background:var(--card)}.chi input{flex:1;border:1.5px solid var(--line);border-radius:99px;padding:10px 16px;font-family:inherit;font-size:1rem;background:var(--bg);color:var(--ink)}.chi button{border:0;background:var(--brand);color:#fff;border-radius:99px;padding:0 18px;font-family:inherit;font-weight:600;cursor:pointer}.chn{font-size:.72rem;color:var(--mute);text-align:center;padding:4px 10px 8px;background:var(--card)}.dots span{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:var(--mute);animation:dt 1s infinite}.dots span:nth-child(2){animation-delay:.2s}.dots span:nth-child(3){animation-delay:.4s}@keyframes dt{0%,100%{opacity:.3}50%{opacity:1}}@media(min-width:700px){#chat{align-items:center}.chbox{border-radius:22px}}';
+document.head.appendChild(st);
+var btn=el('button','');btn.id='chbtn';btn.setAttribute('aria-label','اسأل المساعد');var bi=document.createElement('img');bi.src=avatar;bi.alt='';btn.appendChild(bi);btn.appendChild(el('i'));btn.appendChild(document.createTextNode('اسأل المساعد'));document.body.appendChild(btn);
+var ch=el('div');ch.id='chat';ch.hidden=true;var box=el('div','chbox');
+var hd=el('div','chh');var hi=document.createElement('img');hi.src=avatar;hi.alt='';hd.appendChild(hi);var ht=el('div');ht.appendChild(el('b','',CONFIG.botName));ht.appendChild(el('small','','ذكاء اصطناعي بأسلوب د. السيد'));hd.appendChild(ht);var cx=el('button','','✕');cx.setAttribute('aria-label','إغلاق');hd.appendChild(cx);
+var ms=el('div','chm'),sg=el('div','chs'),inb=el('div','chi'),inp=document.createElement('input');inp.placeholder='اكتب سؤالك...';inp.setAttribute('autocomplete','off');var send=el('button','','إرسال');inb.appendChild(inp);inb.appendChild(send);
+box.appendChild(hd);box.appendChild(ms);box.appendChild(sg);box.appendChild(inb);box.appendChild(el('div','chn','⚠️ أنا مساعد ذكاء اصطناعي ولست الدكتور نفسه. المعلومات للتوعية فقط وما بتغنيش عن الطبيب أو الصيدلي. في الطوارئ اتصل بالإسعاف 123.'));ch.appendChild(box);document.body.appendChild(ch);
+var hist=[];
+function add(t,c){var m=el('div','msg '+c,t);ms.appendChild(m);ms.scrollTop=ms.scrollHeight;return m}
+function open_(){ch.hidden=false;if(!ms.children.length){add('أهلًا! أنا المساعد الذكي بتاع د. السيد إسماعيل 👋\nأنا ذكاء اصطناعي (مش الدكتور نفسه)، بجاوب على أسئلتك الدوائية العامة والعناية بالبشرة من محتوى الموقع.\nتحب تسأل عن إيه؟','bot')}setTimeout(function(){inp.focus()},100)}
+btn.onclick=open_;cx.onclick=function(){ch.hidden=true};ch.onclick=function(e){if(e.target===ch)ch.hidden=true};
+['أعراض Omeprazole الجانبية','روتين لبشرة دهنية','Warfarin و Ibuprofen ينفعوا مع بعض؟','واقي شمس مناسب؟','إزاي آخد Levothyroxine؟'].forEach(function(t){var c=el('button','chip',t);c.onclick=function(){inp.value=t;go_()};sg.appendChild(c)});
+function norm(s){return String(s).toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[إأآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
+function toks(s){return norm(s).split(/[^a-z0-9\u0621-\u064A]+/).filter(function(w){return w.length>=2})}
+var STOP={'ايه':1,'اي':1,'من':1,'في':1,'علي':1,'على':1,'عن':1,'هل':1,'ده':1,'دي':1,'انا':1,'عندي':1,'لو':1,'ممكن':1,'اعمل':1,'the':1,'is':1,'and':1};
+function corpus(){var c=[];(window.TIPS||[]).forEach(function(t){c.push({t:t[0],x:t[1]})});(window.INFO||[]).forEach(function(t){c.push({t:'معلومة دوائية',x:t})});(window.INT_||[]).forEach(function(t){c.push({t:'تداخل: '+t[0],x:t[1]})});(window.CS||[]).forEach(function(t){c.push({t:t[2]+' ('+t[1]+')',x:t[4]+'\n'+t[5]+'\nمتى تروح للدكتور: '+t[6]})});(window.DD||[]).forEach(function(t){c.push({t:t[1]+' ('+t[0]+')',x:t[2]+'\n'+t[3]})});(window.SK||[]).forEach(function(t){c.push({t:t[1],x:t[2]})});(window.__D2||[]).forEach(function(t){c.push({t:t[0]+' ('+t[1]+')',x:'الآلية: '+t[2]+'\nالاستخدام: '+t[3]+'\nطريقة الاستخدام: '+t[4]+'\nنصيحة: '+t[5]+'\nتحذير: '+t[6]})});return c}
+var CP=null;
+function search(q,n){if(!CP)CP=corpus();var qt=toks(q).filter(function(w){return !STOP[w]});if(!qt.length)return[];var sc=[];CP.forEach(function(c,i){var hay=norm(c.t+' '+c.x),s=0;qt.forEach(function(w){if(hay.indexOf(w)>=0)s+=(/[a-z]/.test(w)?3:1)+(norm(c.t).indexOf(w)>=0?2:0)});if(s>0)sc.push([s,i])});sc.sort(function(a,b){return b[0]-a[0]});return sc.slice(0,n).map(function(a){return CP[a[1]]})}
+var EMER=/صعوب[ةه] (في )?(ال)?تنفس|ضيق (في )?(ال)?نفس شديد|الم (في )?(ال)?صدر|تورم (ال)?لسان|تورم (ال)?حلق|نزيف شديد|اغماء|تشنج|جرعه زايده|جرعة زايدة|تسمم|ابتلع|انتحار|اموت|اذي نفسي|anaphyla|overdose/;
+function interact(q){var P=window.__PAIRS||[],n=norm(q),found=[];P.forEach(function(p){[p[0],p[1]].forEach(function(d){if(found.indexOf(d)<0&&n.indexOf(norm(d))>=0)found.push(d)})});if(found.length<2)return null;var L={Major:'خطير',Moderate:'متوسط',Minor:'بسيط'};var out=[];for(var i=0;i<found.length;i++)for(var j=i+1;j<found.length;j++){var a=found[i],b=found[j];var f=P.filter(function(p){return (p[0]===a&&p[1]===b)||(p[0]===b&&p[1]===a)})[0];if(f)out.push('• '+a+' + '+b+' ('+L[f[2]]+'): '+f[3])}return out.length?'التداخلات المسجّلة في الموقع:\n'+out.join('\n')+'\nمتأكدش من الباقي، اسأل الصيدلي قبل الجمع بين الدوا.':null}
+function local(q){var a=window.__answer&&window.__answer(q,interact,search);if(a)return a;var it=interact(q);if(it)return it;var r=search(q,3);if(!r.length)return 'مالقيتش إجابة واضحة في محتوى الموقع للسؤال ده. جرّب تكتبه بكلمات تانية، أو اسأل الصيدلي أو الدكتور مباشرة.';return 'ده اللي لقيته في الموقع:\n\n'+r.map(function(c){return '📌 '+c.t+'\n'+c.x}).join('\n\n')+'\n\nلو حالتك محتاجة تقييم، اتجه للدكتور أو الصيدلي.'}
+async function ask(q){if(EMER.test(norm(q))||EMER.test(q))return {alert:true,t:'⚠️ الحالة دي ممكن تكون طارئة. اتصل بالإسعاف 123 أو روح أقرب طوارئ فورًا، وماتستناش رد من تطبيق. لو في خطر عليك أو على حد، كلّم حد قريب منك دلوقتي.'};
+var ctx=(window.__ctx?window.__ctx(q)+'\n---\n':'')+search(q,3).map(function(c){return c.t+': '+c.x}).join('\n---\n');
+if(CONFIG.aiEndpoint){try{var r=await fetch(CONFIG.aiEndpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:hist.slice(-8),context:ctx})});if(r.ok){var j=await r.json();if(j.reply)return {t:j.reply}}}catch(e){}}
+return {t:local(q)}}
+var busy=false;
+async function go_(){var q=inp.value.trim();if(!q||busy)return;inp.value='';sg.style.display='none';add(q,'me');hist.push({role:'user',content:q});busy=true;var w=add('','bot');w.innerHTML='<span class="dots"><span></span><span></span><span></span></span>';var a=await ask(q);w.className='msg '+(a.alert?'bot alert':'bot');w.textContent=a.t;hist.push({role:'assistant',content:a.t});ms.scrollTop=ms.scrollHeight;busy=false}
+send.onclick=go_;inp.onkeydown=function(e){if(e.key==='Enter')go_()};
+badge();
+})();
+
+/* ===== v7: knowledge base, smarter assistant, games & library (data-driven) ===== */
+(function(){
+var KB=C.KB;
+var GAMES=C.GAMES;
+var LIBRARY=C.LIBRARY;
+function norm(s){return String(s).toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[إأآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
+function has(q,a){a=norm(a);if(/^[a-z0-9 \-]+$/.test(a)){var re=new RegExp('(^|[^a-z0-9])'+a.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z0-9]|$)');return re.test(q)}return q.indexOf(a)>=0}
+function drugs(q){var n=norm(q),out=[];KB.forEach(function(k){var best=0;k.a.concat([k.n]).forEach(function(a){if(a.length>best&&has(n,a))best=a.length});if(best)out.push([best,k])});out.sort(function(a,b){return b[0]-a[0]});return out.map(function(x){return x[1]})}
+var KW={dose:['جرعه','كام مج','مجم','mg','ملجم','مللي','كميه'],i:['تداخل','مع بعض','ينفع مع','اخده مع','ياخد مع','اتاخد مع'],se:['اعراض جانبيه','اثار جانبيه','جانبي','مضاره','ضرر','side effect','اعراضه'],w:['ممنوع','تحذير','حامل','حمل','رضاعه','موانع','خطر','احتياطات','تحذيرات'],m:['ميكانيزم','بيشتغل','اليه','طريقه عمل','moa','بيعمل ايه جوه'],h:['ازاي','طريقه','اخد','موعد','وقت','قبل الاكل','بعد الاكل','كام مره','بيتاخد','يتاخد'],u:['بيستخدم','لزمته','لايه','بيعالج','دواعي','بيعمل ايه','استخدامات','ده لايه']};
+function intent(n){for(var k of ['dose','i','se','w','m','h','u']){if(KW[k].some(function(w){return n.indexOf(w)>=0}))return k}return ''}
+var LBL={se:'⚠️ الأعراض الجانبية',w:'🚫 تحذيرات',h:'🥣 طريقة الاستخدام',u:'📌 الاستخدام',m:'⚙️ آلية العمل',i:'🔁 التداخلات'};
+function card(k){var s='💊 '+k.n+' — '+k.c+'\n\n📌 الاستخدام: '+k.u+'\n🥣 طريقة الاستخدام: '+k.h+'\n⚠️ تحذيرات: '+k.w;if(k.t)s+='\n💡 '+k.t;return s+'\n\nتقدر تسألني كمان عن: الأعراض الجانبية، آلية العمل، التداخلات.'}
+var R_TYPES=[['oily',['دهنيه','دهني','حبوب','حب شباب','مسام']],['dry',['جافه','جاف','نشفه']],['combo',['مختلطه','مختلط']],['sens',['حساسه','حساس','احمرار']],['pig',['تصبغات','بقع','نمش','تفتيح','كلف']],['aging',['تجاعيد','تقدم','شيخوخه','خطوط']]];
+var P_CATS=[[0,['واقي','شمس','sunscreen']],[1,['حب شباب','حبوب','acne']],[2,['غسول','cleanser','منظف']],[3,['مرطب','ترطيب']],[4,['تفتيح','تصبغات','نمش']],[5,['تجاعيد','anti aging']],[6,['شعر','شامبو']]];
+function routine(n){if(!/روتين|routine/.test(n))return null;var RR=window.__R;if(!RR)return null;var key=null;R_TYPES.forEach(function(t){if(!key&&t[1].some(function(w){return n.indexOf(w)>=0}))key=t[0]});if(!key)return 'قولي نوع بشرتك (دهنية، جافة، مختلطة، حساسة، تصبغات، تجاعيد) وأديك روتين صباحي ومسائي. وفي تاب البشرة ← Cosmo ← "بناء روتين" هتلاقيه مع منتجات مقترحة.';var x=RR[key];var f=function(a){return a.map(function(s,i){return (i+1)+'. '+s[0]+': '+s[1]}).join('\n')};return '🗓️ روتين البشرة ال'+x.l+'\n\n☀️ الصبح:\n'+f(x.am)+'\n\n🌙 المساء:\n'+f(x.pm)+'\n\n💡 '+x.tips.join('\n💡 ')+'\n\nمنتجات مقترحة بصورها في تاب البشرة ← Cosmo ← بناء روتين.'}
+function products(n){if(!/منتج|اقترح|ترشح|ايه احسن|احسن|مناسب|ينفع/.test(n))return null;var D=window.__PG;if(!D)return null;var cat=null;P_CATS.forEach(function(c){if(cat===null&&c[1].some(function(w){return n.indexOf(w)>=0}))cat=c[0]});if(cat===null)return null;var out=[],used={};for(var i=0;i<D.PG.length&&out.length<6;i++){var p=D.PG[i];if(p[1]!==cat||used[p[0]])continue;used[p[0]]=1;out.push('• '+p[2]+' ('+D.GB[p[0]]+')')}if(!out.length)return null;return 'ممكن تبص على:\n'+out.join('\n')+'\n\nشوف صورهم في تاب البشرة ← معرض المنتجات. واختيار المنتج الأنسب بيتوقف على نوع بشرتك، ولو عندك مشكلة مستمرة استشير دكتور جلدية.'}
+window.__answer=function(q,interact,search){var n=norm(q);
+if(/^(سلام|السلام|مرحبا|اهلا|هاي|ازيك|ازاي حالك|عامل ايه|hi|hello|صباح|مساء)/.test(n))return 'أهلًا بيك! 👋 اسألني عن دوا (استخدامه، أعراضه، تحذيراته، تداخلاته) أو عن العناية بالبشرة وروتين مناسب.';
+if(/شكرا|متشكر|thanks/.test(n))return 'العفو! لو عندك أي سؤال تاني أنا موجود. وصحتك أمانة، فاسأل الصيدلي لو محتاج تأكيد 💚';
+var r=routine(n);if(r)return r;
+var ds=drugs(q);
+if(ds.length>=2){var it=interact(q);if(it)return it;var parts=[];ds.slice(0,3).forEach(function(a){ds.slice(0,3).forEach(function(b){if(a!==b&&norm(a.i).indexOf(norm(b.n))>=0&&parts.indexOf(a.n+'>'+b.n)<0&&parts.indexOf(b.n+'>'+a.n)<0){parts.push(a.n+'>'+b.n)}})});if(parts.length)return 'من معلومات الموقع:\n'+ds.slice(0,2).map(function(k){return '• '+k.n+': '+k.i}).join('\n')+'\n\nمتأكدش من كل التداخلات، اسأل الصيدلي قبل الجمع بين الدوائين.';return 'مفيش تداخل مسجّل بين '+ds[0].n+' و '+ds[1].n+' في قاعدة الموقع، لكن ده مش معناه إنه آمن 100%. جرّب فاحص التداخلات في تاب "تداخلات" أو اسأل الصيدلي.'}
+if(ds.length===1){var k=ds[0],t=intent(n);
+if(t==='dose')return 'الجرعة بتتحدد حسب السن والوزن والحالة ووظايف الكبد والكلى، فاسأل الصيدلي أو الدكتور.\n\nمعلومة عامة عن '+k.n+': '+k.h+'\n\n⚠️ '+k.w;
+if(t&&LBL[t]){var txt=t==='se'?k.s:t==='w'?k.w:t==='h'?k.h:t==='u'?k.u:t==='m'?k.m:k.i;return '💊 '+k.n+'\n\n'+LBL[t]+': '+txt+'\n\nلو حالتك محتاجة تقييم أو عندك أمراض مزمنة، اسأل الصيدلي أو الدكتور.'}
+return card(k)}
+var pr=products(n);if(pr)return pr;
+return null};
+window.__ctx=function(q){return drugs(q).slice(0,2).map(function(k){return k.n+' ('+k.c+'): الآلية: '+k.m+' | الاستخدام: '+k.u+' | طريقة الاستخدام: '+k.h+' | أعراض جانبية: '+k.s+' | تحذيرات: '+k.w+' | تداخلات: '+k.i}).join('\n---\n')};
+/* games (data-driven) */
+var gp=document.querySelector('#p-game .in');if(gp){var old=gp.querySelector('.card.gm');if(old)old.remove();
+GAMES.forEach(function(g){var c=el('div','card gm');c.style.marginBottom='14px';c.appendChild(el('div','ic',g.i||'🎮'));var b=el('div');b.appendChild(el('h3','',g.t));b.appendChild(el('p','',g.d||''));var a=el('a','btn p',g.b||'ابدأ اللعبة');a.href=g.u;a.target='_blank';a.rel='noopener';b.appendChild(a);c.appendChild(b);gp.appendChild(c)})}
+/* library: books, files, summaries */
+var lp=el('section','panel');lp.id='p-library';var li=el('div','in');li.style.justifyContent='flex-start';lp.appendChild(li);
+li.appendChild(el('h2','','📚 المكتبة'));li.appendChild(el('p','sub','كتب وملخصات وملفات PDF'));
+var lc=el('div','chips'),lg=el('div','gg');lg.style.gridTemplateColumns='repeat(auto-fill,minmax(180px,1fr))';li.appendChild(lc);li.appendChild(lg);var cur='All';
+function lr(){lg.innerHTML='';var L=LIBRARY.filter(function(x){return cur==='All'||x.k===cur});
+if(!L.length){var e=el('div','card');e.style.gridColumn='1/-1';e.style.textAlign='center';e.appendChild(el('div','ic','📚'));e.lastChild.style.fontSize='3rem';e.appendChild(el('h3','','قريبًا'));e.appendChild(el('p','','هنضيف هنا كتب وملخصات وملفات مفيدة.'));lg.appendChild(e);return}
+L.forEach(function(x){var c=el('div','gcard');if(x.c){var im=document.createElement('img');im.src=x.c;im.alt=x.t;im.loading='lazy';c.appendChild(im)}else{var ph=el('div','',x.k==='كتاب'?'📖':'📄');ph.style.cssText='font-size:3rem;height:130px;display:flex;align-items:center;justify-content:center;background:var(--soft);border-radius:10px';c.appendChild(ph)}
+c.appendChild(el('small','',x.k||''));c.appendChild(el('b','',x.t));c.lastChild.style.direction='rtl';if(x.d){var p=el('p','dnote',x.d);p.style.margin='4px 0 8px';c.appendChild(p)}
+var a=el('a','btn p',x.b||'فتح');a.href=x.u;a.target='_blank';a.rel='noopener';a.style.cssText='padding:6px 14px;font-size:.88rem;display:inline-block;margin-left:6px';if(x.pv){a.onclick=function(e){if(window.__viewer){e.preventDefault();window.__viewer(x.pv,x.t,x.dl,x.u)}}}c.appendChild(a);if(x.dl){var d2=el('a','btn',x.bd||'⬇ تحميل');d2.href=x.dl;d2.target='_blank';d2.rel='noopener';d2.style.cssText='padding:6px 14px;font-size:.88rem;display:inline-block';c.appendChild(d2)}lg.appendChild(c)})}
+var kinds=[];LIBRARY.forEach(function(x){if(x.k&&kinds.indexOf(x.k)<0)kinds.push(x.k)});
+function ch(l,v){var b=el('button','chip'+(v==='All'?' on':''),l);b.onclick=function(){cur=v;lc.querySelectorAll('.chip').forEach(function(z){z.classList.remove('on')});b.classList.add('on');lr()};lc.appendChild(b)}
+if(kinds.length>1){ch('الكل','All');kinds.forEach(function(k){ch(k,k)})}lr();
+document.querySelector('main').appendChild(lp);
+var lt=el('button','tab');lt.dataset.p='library';lt.innerHTML='<span>📚</span>المكتبة';lt.onclick=function(){go('library')};document.querySelector('.tab[data-p="tips"]').insertAdjacentElement('beforebegin',lt);
+var lg2=document.querySelector('.logo');if(lg2){var sv=lg2.querySelector('svg');lg2.innerHTML='';if(sv)lg2.appendChild(sv);lg2.appendChild(document.createTextNode('روشتة'))}
+})();
+
+document.getElementById('qgo').onclick=qStart;
+</script>
+<script>
+/* PWA: service worker + زر التثبيت */
+if('serviceWorker' in navigator){addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+(function(){var dp=null,standalone=matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;if(standalone)return;
+var ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
+var b=document.createElement('button');b.className='mode';b.id='ibtn';b.textContent='📲';b.title='ثبّت التطبيق';b.hidden=!ios;
+var host=document.getElementById('bell');if(host)host.insertAdjacentElement('beforebegin',b);
+addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.hidden=false});
+b.onclick=function(){if(dp){dp.prompt();dp=null;b.hidden=true}else{var m=document.createElement('div');m.style.cssText='position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:30;padding:20px';m.innerHTML='<div class="mbox" style="text-align:start;max-width:420px"><h3>📲 ثبّت التطبيق</h3><p style="font-size:1rem;font-weight:400">على iPhone: افتح الموقع في Safari، اضغط زر المشاركة (⬆️) ثم "Add to Home Screen".</p><p style="font-size:1rem;font-weight:400">على Android: من قائمة المتصفح اختار "Install app" أو "Add to Home screen".</p><button class="btn p" id="ibc">تمام</button></div>';document.body.appendChild(m);m.onclick=function(e){if(e.target===m||e.target.id==='ibc')m.remove()}}}})();
+</script>
+<script src="firebase-config.js"></script><script src="account.js"></script><script src="onboard.js"></script><script src="drugs.js"></script>
+</body>
+</html>
