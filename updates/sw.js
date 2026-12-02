@@ -1,7 +1,25 @@
 /* Service worker: يشتغل أوفلاين + تحديثات آمنة.
    لما تغيّر أي ملف ضروري ارفع رقم الإصدار هنا (VERSION) عشان الأجهزة تحدّث نفسها. */
-try{self.window=self;importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js','https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js','firebase-config.js');if(self.FIREBASE_CONFIG&&self.FIREBASE_CONFIG.apiKey){firebase.initializeApp(self.FIREBASE_CONFIG);firebase.messaging()}}catch(e){}
-const VERSION = 'v2026.12.02c';
+/* الإشعارات: الـ service worker بيعرض الإشعار بنفسه (من غير ما يعتمد على مكتبة Firebase)،
+   وده أضمن على الآيفون لأنه بيشترط إن كل رسالة توصل تتعرض فورًا. */
+self.addEventListener('push', e => {
+  let p = {};
+  try { p = e.data ? e.data.json() : {}; } catch (_) { try { p = { notification: { body: e.data.text() } }; } catch (__) {} }
+  const n = p.notification || {}, d = p.data || {};
+  const link = (p.fcmOptions && p.fcmOptions.link) || n.click_action || d.url || self.registration.scope;
+  const opts = { body: n.body || d.body || '', icon: n.icon || 'icons/icon-192.png', badge: 'icons/favicon-48.png', dir: 'rtl', lang: 'ar', data: { url: link } };
+  if (n.image) opts.image = n.image;
+  e.waitUntil(self.registration.showNotification(n.title || d.title || 'روشتة', opts));
+});
+self.addEventListener('notificationclick', e => {
+  e.notification.close();
+  const url = (e.notification.data && e.notification.data.url) || self.registration.scope;
+  e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+    for (const c of list) { if (c.url.indexOf(self.registration.scope) === 0 && 'focus' in c) return c.focus(); }
+    return self.clients.openWindow(url);
+  }));
+});
+const VERSION = 'v2026.12.02d';
 const CACHE = 'pharma-' + VERSION;
 /* ملفات أساسية بتتحمّل أول ما التطبيق يتثبّت، كل ملف لوحده (لو واحد ناقص مش بيبوّظ الباقي) */
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'data/content.json', 'images/dr.jpg',
