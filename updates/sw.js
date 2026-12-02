@@ -1,7 +1,7 @@
 /* Service worker: يشتغل أوفلاين + تحديثات آمنة.
    لما تغيّر أي ملف ضروري ارفع رقم الإصدار هنا (VERSION) عشان الأجهزة تحدّث نفسها. */
 try{self.window=self;importScripts('https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js','https://www.gstatic.com/firebasejs/10.12.2/firebase-messaging-compat.js','firebase-config.js');if(self.FIREBASE_CONFIG&&self.FIREBASE_CONFIG.apiKey){firebase.initializeApp(self.FIREBASE_CONFIG);firebase.messaging()}}catch(e){}
-const VERSION = 'v2026.12.02b';
+const VERSION = 'v2026.12.02c';
 const CACHE = 'pharma-' + VERSION;
 /* ملفات أساسية بتتحمّل أول ما التطبيق يتثبّت، كل ملف لوحده (لو واحد ناقص مش بيبوّظ الباقي) */
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'data/content.json', 'images/dr.jpg',
