@@ -589,6 +589,6 @@ var host=document.getElementById('bell');if(host)host.insertAdjacentElement('bef
 addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;b.hidden=false});
 b.onclick=function(){if(dp){dp.prompt();dp=null;b.hidden=true}else{var m=document.createElement('div');m.style.cssText='position:fixed;inset:0;background:rgba(5,20,18,.6);display:flex;align-items:center;justify-content:center;z-index:30;padding:20px';m.innerHTML='<div class="mbox" style="text-align:start;max-width:420px"><h3>📲 ثبّت التطبيق</h3><p style="font-size:1rem;font-weight:400">على iPhone: افتح الموقع في Safari، اضغط زر المشاركة (⬆️) ثم "Add to Home Screen".</p><p style="font-size:1rem;font-weight:400">على Android: من قائمة المتصفح اختار "Install app" أو "Add to Home screen".</p><button class="btn p" id="ibc">تمام</button></div>';document.body.appendChild(m);m.onclick=function(e){if(e.target===m||e.target.id==='ibc')m.remove()}}}})();
 </script>
-<script src="firebase-config.js"></script><script src="account.js"></script><script src="onboard.js"></script><script src="streak.js"></script><script src="drugs.js"></script>
+<script src="firebase-config.js"></script><script src="account.js"></script><script src="onboard.js"></script><script src="streak.js"></script><script src="icons.js"></script><script src="drugs.js"></script><script src="qbank.js"></script>
 </body>
 </html>

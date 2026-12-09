@@ -16,7 +16,7 @@ function nz(s){return String(s||'').toLowerCase().replace(/\(.*?\)/g,'').replace
 var BR=[],BY={},BG={},loaded=false;
 var p=el('section','panel');p.id='p-meds';var w=el('div','in');w.style.justifyContent='flex-start';p.appendChild(w);
 w.appendChild(el('h2','','💊 دليل الأدوية'));var sub=el('p','sub','');w.appendChild(sub);
-var q=document.createElement('input');q.type='search';q.placeholder='ابحث: Voltaren، ميتفورمين، ضغط...';q.style.cssText='width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;margin:6px 0 10px;direction:ltr;text-align:right';w.appendChild(q);
+var q=document.createElement('input');q.type='search';q.placeholder='ابحث باسم الدوا أو المشكلة: صداع، ضغط، Voltaren...';q.style.cssText='width:100%;padding:11px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;margin:6px 0 10px;direction:ltr;text-align:right';w.appendChild(q);var qc=el('div','chips');qc.style.cssText='flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px';['صداع','ضغط','سكر','حموضة','برد','كحة','حساسية','مضاد حيوي','فيتامين','قلق','نوم','مغص'].forEach(function(k){var c=el('button','chip',k);c.onclick=function(){q.value=k;shown=60;r()};qc.appendChild(c)});w.appendChild(qc);
 var src='all',cat='All',let_='All',shown=60;
 var cs=el('div','chips'),ls=el('div','chips');ls.style.cssText='flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px';
 var sel=document.createElement('select');sel.style.cssText='width:100%;padding:9px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit;margin:2px 0 8px';
@@ -62,10 +62,17 @@ if(d[2])para(sect(S.b,'يُستخدم في'),d[2]);if(d[3])para(sect(S.b,'الت
 var key=nz(d[1]),m=BG[key]||[];if(m.length){var ss=sect(S.b,'📘 نفس المادة الفعالة في كتاب روشتة (تفاصيل كاملة)');var wr=el('div');wr.style.cssText='display:flex;flex-wrap:wrap;gap:7px';m.slice(0,24).forEach(function(t){var c=el('button','chip',t.n);c.style.direction='ltr';c.onclick=function(){S.close();openBrand(t)};wr.appendChild(c)});ss.appendChild(wr)}
 foot(S.b,slide?'ملخص من مكتبة روشتة':'من دليل روشتة')}
 /* ===== القايمة ===== */
-function items(){var s=q.value.trim().toLowerCase(),out=[];
-if(src!=='old')BR.forEach(function(b){if(cat!=='All'&&b.ca!==cat)return;if(let_!=='All'&&b.l!==let_)return;if(s&&(b.n+' '+b.g+' '+b.ca+' '+b.ce).toLowerCase().indexOf(s)<0)return;out.push({b:b})});
-if(src!=='book'&&let_==='All')DB.forEach(function(d){if(BY[nz(d[0])])return;if(cat!=='All'&&d[3]!==cat)return;if(s&&(d[0]+' '+d[1]+' '+d[2]).toLowerCase().indexOf(s)<0)return;out.push({o:d})});
-return out}
+function an(s){return String(s||'').toLowerCase().replace(/[\u064B-\u0652\u0640]/g,'').replace(/[إأآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه')}
+var SYN={'ضغط':['hypertension','antihypertensive','خافض'],'سكر':['سكري','diabetes','glucose','هيموجلوبين'],'سكري':['سكر','diabetes'],'حموضه':['حرقان','ارتجاع','معده','antacid','ppi','reflux'],'معده':['قرحه','حموضه','هضم'],'برد':['نزلات','زكام','سعال','كحه','cold'],'زكام':['برد','نزلات'],'كحه':['سعال','cough','صدر'],'سعال':['كحه','cough'],'صداع':['مسكن','migraine','نصفي'],'حساسيه':['هيستامين','antihistamine','allerg','حساسيه'],'قلق':['اكتئاب','anxiety','مهدئ'],'اكتئاب':['قلق','depress'],'نوم':['ارق','منوم','insomnia'],'ارق':['نوم','منوم'],'كوليسترول':['دهون','statin'],'دهون':['كوليسترول','statin'],'اسهال':['diarrhea','امساك'],'امساك':['ملين','constipation'],'غثيان':['قيء','استفراغ','nausea'],'استفراغ':['قيء','غثيان'],'مغص':['تقلصات','antispasmodic','قولون'],'انتفاخ':['غازات','gas','هضم'],'غازات':['انتفاخ','gas'],'حمل':['تبويض','فوليك','فيتامين'],'بروستاتا':['prostate','tamsulosin'],'مثانه':['بول','مسالك'],'فطريات':['antifungal','فطري'],'حيوي':['antibiotic','عدوي','بكتيريا'],'التهاب':['nsaid','مضاد للالتهاب'],'الم':['مسكن','pain','analgesic'],'مسكن':['الم','analgesic'],'فيتامين':['vitamin','مكمل'],'حديد':['انيميا','iron','فقر'],'انيميا':['حديد','فقر','iron'],'عضلات':['مرخي','relaxant','شد'],'عظام':['كالسيوم','هشاشه','مفاصل'],'درقيه':['thyroid','levothyroxine','غده'],'غده':['درقيه','thyroid'],'ربو':['صدر','bronch','asthma','تنفس'],'صدر':['ربو','كحه','تنفس'],'تبويض':['clomiphene','خصوبه'],'قلب':['cardio','ذبحه','نبض'],'صرع':['epilep','تشنج'],'تشنج':['صرع','epilep'],'دوخه':['دوار','vertigo'],'دوار':['دوخه','vertigo'],'نقرس':['gout','حمض اليوريك'],'جلد':['derm','طفح','حكه'],'حكه':['حساسيه','جلد']};
+var STOP={'عندي':1,'عايز':1,'عاوز':1,'ايه':1,'دوا':1,'ادويه':1,'علاج':1,'لو':1,'في':1,'من':1,'مع':1,'علي':1,'انا':1,'ده':1,'دي':1,'هل':1,'اللي':1,'ازاي':1,'بتاع':1,'كام':1,'for':1,'the':1,'and':1};
+function toks(q){return an(q).split(/\s+/).filter(function(t){return t&&!STOP[t]}).map(function(t){return t.replace(/^ال/,'')}).filter(Boolean)}
+function hay(o,isB){if(o._h)return o._h;o._h=isB?{n:an(o.n),g:an(o.g),c:an(o.ca+' '+o.ce+' '+(o.fl||[]).join(' ')),u:an(o.u),h:an(o.h+' '+o.p),s:an((o.s||[]).join(' '))}:{n:an(o[0]),g:an(o[1]),c:an(o[3]),u:an(o[2]),h:'',s:''};return o._h}
+function score(o,isB,T,or){var H=hay(o,isB),tot=0;for(var i=0;i<T.length;i++){var t0=T[i],A=[t0].concat((SYN[t0]||[]).map(an)),best=0;if(t0.length>3&&t0.charAt(0)==='و'){var t1=t0.slice(1);A.push(t1);(SYN[t1]||[]).forEach(function(x){A.push(an(x))})}A.forEach(function(a,ix){var w=ix?0.6:1;var v=0;if(H.n.indexOf(a)>=0)v=H.n.indexOf(a)===0?15:10;else if(H.g.indexOf(a)>=0)v=7;else if(H.c.indexOf(a)>=0)v=5;else if(H.u.indexOf(a)>=0)v=4;else if(H.s.indexOf(a)>=0)v=2;else if(H.h.indexOf(a)>=0)v=1;if(v*w>best)best=v*w});if(!best){if(or)continue;return 0}tot+=best}return tot}
+function items(){var T=toks(q.value),out=build(T,false);if(!out.length&&T.length>1)out=build(T,true);return out}
+function build(T,or){var out=[];
+if(src!=='old')BR.forEach(function(b){if(cat!=='All'&&b.ca!==cat)return;if(let_!=='All'&&b.l!==let_)return;var sc=T.length?score(b,true,T,or):1;if(!sc)return;out.push({b:b,s:sc})});
+if(src!=='book'&&let_==='All')DB.forEach(function(d){if(BY[nz(d[0])])return;if(cat!=='All'&&d[3]!==cat)return;var sc=T.length?score(d,false,T,or):1;if(!sc)return;out.push({o:d,s:sc*0.9})});
+if(T.length)out.sort(function(a,b){return b.s-a.s});return out}
 function r(){g.innerHTML='';var all=items(),n=0;
 all.forEach(function(x){if(n++>=shown)return;var c=el('div','gcard');c.style.cursor='pointer';
 if(x.b){var b=x.b;if(b.i){var i=document.createElement('img');i.src=b.i;i.alt=b.n;i.loading='lazy';i.style.cssText='width:100%;height:110px;object-fit:contain;background:#fff;border-radius:10px';c.appendChild(i)}else{var ph=el('div','','💊');ph.style.cssText='height:110px;display:flex;align-items:center;justify-content:center;font-size:2.4rem;background:var(--card);border-radius:10px';c.appendChild(ph)}
@@ -74,7 +81,7 @@ else{var d=x.o,sl=d.length>5;if(sl)c.style.gridColumn='span 2';var i0=document.c
 g.appendChild(c)});
 if(!all.length)g.appendChild(el('p','sub','مفيش نتيجة. جرّب اسم تاني.'));
 more.style.display=all.length>shown?'block':'none';more.textContent='عرض المزيد ('+(all.length-shown)+')';
-sub.textContent=(BR.length?BR.length+' دواء بالتفاصيل الكاملة من كتاب روشتة، + ':'')+DB.length+' ملخص وعلامة تجارية بالصور. ابحث بالاسم التجاري أو المادة الفعالة'}
+sub.textContent=(BR.length?BR.length+' دواء بالتفاصيل الكاملة من كتاب روشتة، + ':'')+DB.length+' ملخص وعلامة تجارية بالصور. ابحث بالاسم أو المادة الفعالة أو المشكلة (صداع، ضغط، حموضة...)'}
 more.onclick=function(){shown+=60;r()};q.oninput=function(){shown=60;r()};
 function ready(list){BR=list;BR.forEach(function(b){String(b.n).split(/\s*[·\/]\s*(?=[A-Za-z])/).forEach(function(x){if(!BY[nz(x)])BY[nz(x)]=b});BY[nz(b.n)]=b;var k=nz(b.g);(BG[k]=BG[k]||[]).push(b)});loaded=true;drawSrc();drawLet();drawSel();r();
 var m=/[?&]med=(b\d+)/.exec(location.search);if(m){var t=BR.filter(function(b){return b.id===m[1]})[0];if(t){go('meds');openBrand(t)}}}

@@ -14,16 +14,19 @@ self.addEventListener('push', e => {
 self.addEventListener('notificationclick', e => {
   e.notification.close();
   const url = (e.notification.data && e.notification.data.url) || self.registration.scope;
+  let internal = true;
+  try { internal = new URL(url, self.registration.scope).origin === self.location.origin; } catch (_) {}
+  if (!internal) { e.waitUntil(self.clients.openWindow(url)); return; } /* لينك خارجي (فيديو يوتيوب) بيتفتح لوحده */
   e.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
-    for (const c of list) { if (c.url.indexOf(self.registration.scope) === 0 && 'focus' in c) return c.focus(); }
+    for (const c of list) { if (c.url.indexOf(self.registration.scope) === 0 && 'focus' in c) { return c.focus().then(w => { if (w && /[?&]med=/.test(url) && 'navigate' in w) return w.navigate(url); }); } }
     return self.clients.openWindow(url);
   }));
 });
-const VERSION = 'v2026.12.03a';
+const VERSION = 'v2026.12.08b';
 const CACHE = 'pharma-' + VERSION;
 /* ملفات أساسية بتتحمّل أول ما التطبيق يتثبّت، كل ملف لوحده (لو واحد ناقص مش بيبوّظ الباقي) */
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'data/content.json', 'data/brands.json', 'images/dr.jpg',
-  'firebase-config.js', 'account.js', 'onboard.js', 'drugs.js', 'streak.js',
+  'firebase-config.js', 'account.js', 'onboard.js', 'drugs.js', 'streak.js', 'icons.js', 'qbank.js', 'data/qbank.json',
   'icons/icon-192.png', 'icons/favicon-48.png', 'icons/apple-touch-icon.png'];
 
 const strip = u => { const x = new URL(u, self.location); return x.origin + x.pathname; };
