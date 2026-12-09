@@ -57,6 +57,8 @@ jobs:
           unzip -p site.zip data/content.json > notify/content.json
           unzip -q -o site.zip 'tools/merge.py' -d _tools
           python3 _tools/tools/merge.py notify/content.json updates/extra.json
+                    if [ -f notify-send.js ]; then cp notify-send.js notify/send.js; fi
+          if [ -f site6.zip ]; then unzip -p site6.zip data/brands.json > notify/brands.json || true; fi
       - uses: actions/setup-node@v4
         with:
           node-version: 20
