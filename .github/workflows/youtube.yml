@@ -1,0 +1,27 @@
+name: روشتة - إشعارات يوتيوب
+
+on:
+  schedule:
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: yt-notify
+  cancel-in-progress: false
+
+jobs:
+  yt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm install firebase-admin
+      - run: node yt-notify.js
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          YT_CHANNEL_ID: UCu_6hNeqKwkLyQdAIJcRgeA
