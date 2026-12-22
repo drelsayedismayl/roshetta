@@ -22,11 +22,11 @@ self.addEventListener('notificationclick', e => {
     return self.clients.openWindow(url);
   }));
 });
-const VERSION = 'v2026.12.08b';
+const VERSION = 'v2026.12.16a';
 const CACHE = 'pharma-' + VERSION;
 /* ملفات أساسية بتتحمّل أول ما التطبيق يتثبّت، كل ملف لوحده (لو واحد ناقص مش بيبوّظ الباقي) */
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'data/content.json', 'data/brands.json', 'images/dr.jpg',
-  'firebase-config.js', 'account.js', 'onboard.js', 'drugs.js', 'streak.js', 'icons.js', 'qbank.js', 'data/qbank.json',
+  'firebase-config.js', 'account.js', 'onboard.js', 'drugs.js', 'streak.js', 'icons.js', 'qbank.js', 'skin.js', 'data/derm.json', 'data/cosmo.json', 'data/qbank.json',
   'icons/icon-192.png', 'icons/favicon-48.png', 'icons/apple-touch-icon.png'];
 
 const strip = u => { const x = new URL(u, self.location); return x.origin + x.pathname; };
