@@ -90,7 +90,7 @@
   }
 
   function init() {
-    var bell = document.getElementById('bell');
+    var bell = document.getElementById('mode');
     chip = el('button', 'mode'); chip.id = 'streakbtn'; chip.setAttribute('aria-label', 'سلسلة الأيام');
     chip.onclick = openModal;
     if (bell) bell.insertAdjacentElement('beforebegin', chip); else return;

@@ -22,7 +22,7 @@ self.addEventListener('notificationclick', e => {
     return self.clients.openWindow(url);
   }));
 });
-const VERSION = 'v2026.12.16a';
+const VERSION = 'v2026.12.23a';
 const CACHE = 'pharma-' + VERSION;
 /* ملفات أساسية بتتحمّل أول ما التطبيق يتثبّت، كل ملف لوحده (لو واحد ناقص مش بيبوّظ الباقي) */
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'data/content.json', 'data/brands.json', 'images/dr.jpg',
